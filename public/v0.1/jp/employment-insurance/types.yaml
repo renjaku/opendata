@@ -1,0 +1,10 @@
+- id: agriculture-forestry-and-fisheries
+  start: agriculture-forestry-and-fisheries
+  end: construction-related
+
+- id: construction-related
+  start: construction-related
+  end: general
+
+- id: general
+  start: general

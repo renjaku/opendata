@@ -1,0 +1,46 @@
+name: 協会けんぽ東京都
+rateDefinitions:
+  - start: 2024-03
+    end: 2025-03
+    employee:
+      basicHealthRate: 0.0328
+      specificHealthRate: 0.0171
+      careRate: 0.008
+    employer:
+      basicHealthRate: 0.0328
+      specificHealthRate: 0.0171
+      careRate: 0.008
+
+  - start: 2025-03
+    end: 2026-03
+    employee:
+      basicHealthRate: 0.03265
+      specificHealthRate: 0.0169
+      careRate: 0.00795
+    employer:
+      basicHealthRate: 0.03265
+      specificHealthRate: 0.0169
+      careRate: 0.00795
+
+  - start: 2026-03
+    end: 2026-04
+    employee:
+      basicHealthRate: 0.03305
+      specificHealthRate: 0.0162
+      careRate: 0.0081
+    employer:
+      basicHealthRate: 0.03305
+      specificHealthRate: 0.0162
+      careRate: 0.0081
+
+  - start: 2026-04
+    employee:
+      basicHealthRate: 0.03305
+      specificHealthRate: 0.0162
+      careRate: 0.0081
+      childcareSupportRate: 0.00115
+    employer:
+      basicHealthRate: 0.03305
+      specificHealthRate: 0.0162
+      careRate: 0.0081
+      childcareSupportRate: 0.00115

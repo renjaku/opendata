@@ -1,0 +1,25 @@
+name: 一般
+
+rateDefinitions:
+  - start: 2016-10
+    end: 2017-09
+    employee:
+      pensionRate: 0.09091
+    employer:
+      pensionRate: 0.09091
+      childcareContributionRate: 0.0034
+
+  - start: 2017-09
+    end: 2020-04
+    employee:
+      pensionRate: 0.0915
+    employer:
+      pensionRate: 0.0915
+      childcareContributionRate: 0.0034
+
+  - start: 2020-04
+    employee:
+      pensionRate: 0.0915
+    employer:
+      pensionRate: 0.0915
+      childcareContributionRate: 0.0036

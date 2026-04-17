@@ -1,0 +1,54 @@
+name: ITS
+rateDefinitions:
+  - start: 2024-03
+    end: 2025-04
+    employee:
+      basicHealthRate: 0.026334
+      specificHealthRate: 0.020516
+      adjustmentHealthRate: 0.00065
+      careRate: 0.01
+    employer:
+      basicHealthRate: 0.026334
+      specificHealthRate: 0.020516
+      adjustmentHealthRate: 0.00065
+      careRate: 0.01
+
+  - start: 2025-04
+    end: 2026-03
+    employee:
+      basicHealthRate: 0.0275
+      specificHealthRate: 0.01935
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+    employer:
+      basicHealthRate: 0.0275
+      specificHealthRate: 0.01935
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+
+  - start: 2026-03
+    end: 2026-04
+    employee:
+      basicHealthRate: 0.028129
+      specificHealthRate: 0.018721
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+    employer:
+      basicHealthRate: 0.028129
+      specificHealthRate: 0.018721
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+
+  - start: 2026-04
+    employee:
+      basicHealthRate: 0.026979
+      specificHealthRate: 0.018721
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+      childcareSupportRate: 0.00115
+    employer:
+      basicHealthRate: 0.026979
+      specificHealthRate: 0.018721
+      adjustmentHealthRate: 0.00065
+      careRate: 0.009
+      childcareSupportRate: 0.00115

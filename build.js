@@ -6,24 +6,8 @@ const { glob } = require('glob');
 const SRC_DIR = 'public';
 const DIST_DIR = 'dist';
 
-function addTimezone(obj, tz = '+09:00') {
-  const suffix = 'T00:00:00.000' + tz;
-
-  if (typeof obj === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(obj)) {
-    return obj + suffix;
-  }
-
-  if (Array.isArray(obj)) {
-    return obj.map(item => addTimezone(item, tz));
-  }
-
-  if (typeof obj === 'object' && obj !== null) {
-    return Object.fromEntries(
-      Object.entries(obj).map(([key, value]) => [key, addTimezone(value, tz)])
-    );
-  }
-
-  return obj;
+async function cleanDist() {
+  await fs.rm(DIST_DIR, { recursive: true, force: true });
 }
 
 async function writeJSONFromYAML() {
@@ -31,23 +15,42 @@ async function writeJSONFromYAML() {
   const files = (await glob(targets)).sort();
 
   for (const file of files) {
-    const relative = path.relative(SRC_DIR, file);
-    const outputPath = path.format({
-      ...path.parse(path.join(DIST_DIR, relative)),
-      base: undefined,
-      ext: '.json'
-    });
+    try {
+      const relative = path.relative(SRC_DIR, file);
+      const outputPath = path.format({
+        ...path.parse(path.join(DIST_DIR, relative)),
+        base: undefined,
+        ext: '.json'
+      });
 
-    await fs.mkdir(path.dirname(outputPath), { recursive: true });
+      await fs.mkdir(path.dirname(outputPath), { recursive: true });
 
-    const yaml = await fs.readFile(file, 'utf8');
-    const json = JSON.stringify(addTimezone(YAML.parse(yaml)));
-    await fs.writeFile(outputPath, json);
+      const yaml = await fs.readFile(file, 'utf8');
+      const json = JSON.stringify(YAML.parse(yaml));
+      await fs.writeFile(outputPath, json);
+    } catch (error) {
+      throw new Error(`Failed to convert YAML: ${file}`, { cause: error });
+    }
   }
 }
 
-async function main() {
+async function build({ clean = false } = {}) {
+  if (clean) {
+    await cleanDist();
+  }
+
   await writeJSONFromYAML();
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const clean = args.includes('--clean');
+
+  if (args.some(arg => arg !== '--clean')) {
+    throw new Error(`Unknown option: ${args.find(arg => arg !== '--clean')}`);
+  }
+
+  await build({ clean });
 }
 
 main().catch(error => {

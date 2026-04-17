@@ -1,0 +1,26 @@
+name: 農林水産業及び清酒製造業
+note: 園芸サービス、牛馬の育成、酪農、養鶏、養豚、内水面養殖および特定の船員を雇用する事業については一般の事業の率が適用されます。
+
+rateDefinitions:
+  - start: 2023-04
+    end: 2025-04
+    employee:
+      unemploymentBenefitsRate: 0.007
+    employer:
+      unemploymentBenefitsRate: 0.007
+      twoBusinessesRate: 0.0035
+
+  - start: 2025-04
+    end: 2026-04
+    employee:
+      unemploymentBenefitsRate: 0.0065
+    employer:
+      unemploymentBenefitsRate: 0.0065
+      twoBusinessesRate: 0.0035
+
+  - start: 2026-04
+    employee:
+      unemploymentBenefitsRate: 0.006
+    employer:
+      unemploymentBenefitsRate: 0.006
+      twoBusinessesRate: 0.0035

@@ -1,12 +1,17 @@
 name: 一般
 
 revisions:
-  - start: 2023-04-01
-    end: 2025-04-01
+  - start: 2023-04-01T00:00:00.000+09:00
+    end: 2025-04-01T00:00:00.000+09:00
     employeeRate: 0.006
     employerRate: 0.0095
 
-  - start: 2025-04-01
-    end: null
+  - start: 2025-04-01T00:00:00.000+09:00
+    end: 2026-04-01T00:00:00.000+09:00
     employeeRate: 0.0055
     employerRate: 0.009
+
+  - start: 2026-04-01T00:00:00.000+09:00
+    end: null
+    employeeRate: 0.005
+    employerRate: 0.0085

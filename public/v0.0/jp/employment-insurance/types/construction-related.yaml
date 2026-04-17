@@ -1,12 +1,17 @@
 name: 建設関連事業
 
 revisions:
-  - start: 2023-04-01
-    end: 2025-04-01
+  - start: 2023-04-01T00:00:00.000+09:00
+    end: 2025-04-01T00:00:00.000+09:00
     employeeRate: 0.007
     employerRate: 0.0115
 
-  - start: 2025-04-01
-    end: null
+  - start: 2025-04-01T00:00:00.000+09:00
+    end: 2026-04-01T00:00:00.000+09:00
     employeeRate: 0.0065
     employerRate: 0.011
+
+  - start: 2026-04-01T00:00:00.000+09:00
+    end: null
+    employeeRate: 0.006
+    employerRate: 0.0105
