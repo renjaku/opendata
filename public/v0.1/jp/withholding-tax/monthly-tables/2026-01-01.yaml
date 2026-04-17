@@ -4663,7 +4663,7 @@ general:
         amount: 32890
       - count: 7
         amount: 26410
-    overLowerLimitRate: 0.2042
+    overLowerLimitRate: "0.2042"
 
   - lowerLimit: 790000
     upperLimit: 960000
@@ -4684,7 +4684,7 @@ general:
         amount: 43100
       - count: 7
         amount: 36620
-    overLowerLimitRate: 0.23483
+    overLowerLimitRate: "0.23483"
 
   - lowerLimit: 960000
     upperLimit: 1710000
@@ -4705,7 +4705,7 @@ general:
         amount: 83020
       - count: 7
         amount: 76540
-    overLowerLimitRate: 0.33693
+    overLowerLimitRate: "0.33693"
 
   - lowerLimit: 1710000
     upperLimit: 2130000
@@ -4726,7 +4726,7 @@ general:
         amount: 335720
       - count: 7
         amount: 329240
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2130000
     upperLimit: 2170000
@@ -4747,7 +4747,7 @@ general:
         amount: 510640
       - count: 7
         amount: 504170
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2170000
     upperLimit: 2210000
@@ -4768,7 +4768,7 @@ general:
         amount: 532420
       - count: 7
         amount: 525950
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2210000
     upperLimit: 2250000
@@ -4789,7 +4789,7 @@ general:
         amount: 554200
       - count: 7
         amount: 547730
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2250000
     upperLimit: 3500000
@@ -4810,7 +4810,7 @@ general:
         amount: 575980
       - count: 7
         amount: 569500
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 3500000
     dependents:
@@ -4830,13 +4830,13 @@ general:
         amount: 1086480
       - count: 7
         amount: 1080000
-    overLowerLimitRate: 0.45945
+    overLowerLimitRate: "0.45945"
 
 default:
   - lowerLimit: 0
     upperLimit: 105000
     amount: 0
-    overLowerLimitRate: 0.03063
+    overLowerLimitRate: "0.03063"
 
   - lowerLimit: 105000
     upperLimit: 107000
@@ -5765,8 +5765,8 @@ default:
   - lowerLimit: 740000
     upperLimit: 1710000
     amount: 259200
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 1710000
     amount: 655400
-    overLowerLimitRate: 0.45945
+    overLowerLimitRate: "0.45945"

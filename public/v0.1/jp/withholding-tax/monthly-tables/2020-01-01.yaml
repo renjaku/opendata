@@ -4943,7 +4943,7 @@ general:
         amount: 34580
       - count: 7
         amount: 28120
-    overLowerLimitRate: 0.2042
+    overLowerLimitRate: "0.2042"
 
   - lowerLimit: 780000
     upperLimit: 950000
@@ -4964,7 +4964,7 @@ general:
         amount: 42750
       - count: 7
         amount: 36290
-    overLowerLimitRate: 0.23483
+    overLowerLimitRate: "0.23483"
 
   - lowerLimit: 950000
     upperLimit: 1700000
@@ -4985,7 +4985,7 @@ general:
         amount: 82670
       - count: 7
         amount: 76210
-    overLowerLimitRate: 0.33693
+    overLowerLimitRate: "0.33693"
 
   - lowerLimit: 1700000
     upperLimit: 2170000
@@ -5006,7 +5006,7 @@ general:
         amount: 335370
       - count: 7
         amount: 328910
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2170000
     upperLimit: 2210000
@@ -5027,7 +5027,7 @@ general:
         amount: 532760
       - count: 7
         amount: 526290
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2210000
     upperLimit: 2250000
@@ -5048,7 +5048,7 @@ general:
         amount: 554540
       - count: 7
         amount: 548070
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 2250000
     upperLimit: 3500000
@@ -5069,7 +5069,7 @@ general:
         amount: 576310
       - count: 7
         amount: 569850
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 3500000
     dependents:
@@ -5089,13 +5089,13 @@ general:
         amount: 1086810
       - count: 7
         amount: 1080350
-    overLowerLimitRate: 0.45945
+    overLowerLimitRate: "0.45945"
 
 default:
   - lowerLimit: 0
     upperLimit: 88000
     amount: 0
-    overLowerLimitRate: 0.03063
+    overLowerLimitRate: "0.03063"
 
   - lowerLimit: 88000
     upperLimit: 89000
@@ -6080,8 +6080,8 @@ default:
   - lowerLimit: 740000
     upperLimit: 1700000
     amount: 259800
-    overLowerLimitRate: 0.4084
+    overLowerLimitRate: "0.4084"
 
   - lowerLimit: 1700000
     amount: 651900
-    overLowerLimitRate: 0.45945
+    overLowerLimitRate: "0.45945"

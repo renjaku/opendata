@@ -5,22 +5,22 @@ rateDefinitions:
   - start: 2023-04
     end: 2025-04
     employee:
-      unemploymentBenefitsRate: 0.007
+      unemploymentBenefitsRate: "0.007"
     employer:
-      unemploymentBenefitsRate: 0.007
-      twoBusinessesRate: 0.0035
+      unemploymentBenefitsRate: "0.007"
+      twoBusinessesRate: "0.0035"
 
   - start: 2025-04
     end: 2026-04
     employee:
-      unemploymentBenefitsRate: 0.0065
+      unemploymentBenefitsRate: "0.0065"
     employer:
-      unemploymentBenefitsRate: 0.0065
-      twoBusinessesRate: 0.0035
+      unemploymentBenefitsRate: "0.0065"
+      twoBusinessesRate: "0.0035"
 
   - start: 2026-04
     employee:
-      unemploymentBenefitsRate: 0.006
+      unemploymentBenefitsRate: "0.006"
     employer:
-      unemploymentBenefitsRate: 0.006
-      twoBusinessesRate: 0.0035
+      unemploymentBenefitsRate: "0.006"
+      twoBusinessesRate: "0.0035"
