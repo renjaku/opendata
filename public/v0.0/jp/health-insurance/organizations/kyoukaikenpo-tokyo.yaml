@@ -1,21 +1,25 @@
 name: 協会けんぽ東京都
 revisions:
   - start: 2024-03-01
+    end: 2025-03-01
     rate: 0.0998
     careRate: 0.016
     employeeShareRate: 0.5
 
   - start: 2025-03-01
+    end: 2026-03-01
     rate: 0.0991
     careRate: 0.0159
     employeeShareRate: 0.5
 
   - start: 2026-03-01
+    end: 2026-04-01
     rate: 0.0985
     careRate: 0.0162
     employeeShareRate: 0.5
 
   - start: 2026-04-01
+    end: null
     rate: 0.0985
     careRate: 0.0162
     childcareSupportRate: 0.0023

@@ -1,527 +1,700 @@
 dependents0:
   - lowerLimit: null
+    upperLimit: 68000
     rate: 0
 
   - lowerLimit: 68000
+    upperLimit: 79000
     rate: 0.02042
 
   - lowerLimit: 79000
+    upperLimit: 252000
     rate: 0.04084
 
   - lowerLimit: 252000
+    upperLimit: 300000
     rate: 0.06126
 
   - lowerLimit: 300000
+    upperLimit: 334000
     rate: 0.08168
 
   - lowerLimit: 334000
+    upperLimit: 363000
     rate: 0.10210
 
   - lowerLimit: 363000
+    upperLimit: 395000
     rate: 0.12252
 
   - lowerLimit: 395000
+    upperLimit: 426000
     rate: 0.14294
 
   - lowerLimit: 426000
+    upperLimit: 520000
     rate: 0.16336
 
   - lowerLimit: 520000
+    upperLimit: 601000
     rate: 0.18378
 
   - lowerLimit: 601000
+    upperLimit: 678000
     rate: 0.20420
 
   - lowerLimit: 678000
+    upperLimit: 708000
     rate: 0.22462
 
   - lowerLimit: 708000
+    upperLimit: 745000
     rate: 0.24504
 
   - lowerLimit: 745000
+    upperLimit: 788000
     rate: 0.26546
 
   - lowerLimit: 788000
+    upperLimit: 846000
     rate: 0.28588
 
   - lowerLimit: 846000
+    upperLimit: 914000
     rate: 0.30630
 
   - lowerLimit: 914000
+    upperLimit: 1312000
     rate: 0.32672
 
   - lowerLimit: 1312000
+    upperLimit: 1521000
     rate: 0.35735
 
   - lowerLimit: 1521000
+    upperLimit: 2621000
     rate: 0.38798
 
   - lowerLimit: 2621000
+    upperLimit: 3495000
     rate: 0.41861
 
   - lowerLimit: 3495000
+    upperLimit: null
     rate: 0.45945
 
 dependents1:
   - lowerLimit: null
+    upperLimit: 94000
     rate: 0
 
   - lowerLimit: 94000
+    upperLimit: 243000
     rate: 0.02042
 
   - lowerLimit: 243000
+    upperLimit: 282000
     rate: 0.04084
 
   - lowerLimit: 282000
+    upperLimit: 338000
     rate: 0.06126
 
   - lowerLimit: 338000
+    upperLimit: 365000
     rate: 0.08168
 
   - lowerLimit: 365000
+    upperLimit: 394000
     rate: 0.10210
 
   - lowerLimit: 394000
+    upperLimit: 422000
     rate: 0.12252
 
   - lowerLimit: 422000
+    upperLimit: 455000
     rate: 0.14294
 
   - lowerLimit: 455000
+    upperLimit: 520000
     rate: 0.16336
 
   - lowerLimit: 520000
+    upperLimit: 617000
     rate: 0.18378
 
   - lowerLimit: 617000
+    upperLimit: 699000
     rate: 0.20420
 
   - lowerLimit: 699000
+    upperLimit: 733000
     rate: 0.22462
 
   - lowerLimit: 733000
+    upperLimit: 771000
     rate: 0.24504
 
   - lowerLimit: 771000
+    upperLimit: 814000
     rate: 0.26546
 
   - lowerLimit: 814000
+    upperLimit: 874000
     rate: 0.28588
 
   - lowerLimit: 874000
+    upperLimit: 944000
     rate: 0.30630
 
   - lowerLimit: 944000
+    upperLimit: 1336000
     rate: 0.32672
 
   - lowerLimit: 1336000
+    upperLimit: 1526000
     rate: 0.35735
 
   - lowerLimit: 1526000
+    upperLimit: 2645000
     rate: 0.38798
 
   - lowerLimit: 2645000
+    upperLimit: 3527000
     rate: 0.41861
 
   - lowerLimit: 3527000
+    upperLimit: null
     rate: 0.45945
 
 dependents2:
   - lowerLimit: null
+    upperLimit: 133000
     rate: 0
 
   - lowerLimit: 133000
+    upperLimit: 269000
     rate: 0.02042
 
   - lowerLimit: 269000
+    upperLimit: 312000
     rate: 0.04084
 
   - lowerLimit: 312000
+    upperLimit: 369000
     rate: 0.06126
 
   - lowerLimit: 369000
+    upperLimit: 393000
     rate: 0.08168
 
   - lowerLimit: 393000
+    upperLimit: 420000
     rate: 0.10210
 
   - lowerLimit: 420000
+    upperLimit: 450000
     rate: 0.12252
 
   - lowerLimit: 450000
+    upperLimit: 484000
     rate: 0.14294
 
   - lowerLimit: 484000
+    upperLimit: 520000
     rate: 0.16336
 
   - lowerLimit: 520000
+    upperLimit: 632000
     rate: 0.18378
 
   - lowerLimit: 632000
+    upperLimit: 721000
     rate: 0.20420
 
   - lowerLimit: 721000
+    upperLimit: 757000
     rate: 0.22462
 
   - lowerLimit: 757000
+    upperLimit: 797000
     rate: 0.24504
 
   - lowerLimit: 797000
+    upperLimit: 841000
     rate: 0.26546
 
   - lowerLimit: 841000
+    upperLimit: 902000
     rate: 0.28588
 
   - lowerLimit: 902000
+    upperLimit: 975000
     rate: 0.30630
 
   - lowerLimit: 975000
+    upperLimit: 1360000
     rate: 0.32672
 
   - lowerLimit: 1360000
+    upperLimit: 1526000
     rate: 0.35735
 
   - lowerLimit: 1526000
+    upperLimit: 2669000
     rate: 0.38798
 
   - lowerLimit: 2669000
+    upperLimit: 3559000
     rate: 0.41861
 
   - lowerLimit: 3559000
+    upperLimit: null
     rate: 0.45945
 
 dependents3:
   - lowerLimit: null
+    upperLimit: 171000
     rate: 0
 
   - lowerLimit: 171000
+    upperLimit: 295000
     rate: 0.02042
 
   - lowerLimit: 295000
+    upperLimit: 345000
     rate: 0.04084
 
   - lowerLimit: 345000
+    upperLimit: 398000
     rate: 0.06126
 
   - lowerLimit: 398000
+    upperLimit: 417000
     rate: 0.08168
 
   - lowerLimit: 417000
+    upperLimit: 445000
     rate: 0.10210
 
   - lowerLimit: 445000
+    upperLimit: 477000
     rate: 0.12252
 
   - lowerLimit: 477000
+    upperLimit: 510000
     rate: 0.14294
 
   - lowerLimit: 510000
+    upperLimit: 544000
     rate: 0.16336
 
   - lowerLimit: 544000
+    upperLimit: 647000
     rate: 0.18378
 
   - lowerLimit: 647000
+    upperLimit: 745000
     rate: 0.20420
 
   - lowerLimit: 745000
+    upperLimit: 782000
     rate: 0.22462
 
   - lowerLimit: 782000
+    upperLimit: 823000
     rate: 0.24504
 
   - lowerLimit: 823000
+    upperLimit: 868000
     rate: 0.26546
 
   - lowerLimit: 868000
+    upperLimit: 931000
     rate: 0.28588
 
   - lowerLimit: 931000
+    upperLimit: 1005000
     rate: 0.30630
 
   - lowerLimit: 1005000
+    upperLimit: 1385000
     rate: 0.32672
 
   - lowerLimit: 1385000
+    upperLimit: 1538000
     rate: 0.35735
 
   - lowerLimit: 1538000
+    upperLimit: 2693000
     rate: 0.38798
 
   - lowerLimit: 2693000
+    upperLimit: 3590000
     rate: 0.41861
 
   - lowerLimit: 3590000
+    upperLimit: null
     rate: 0.45945
 
 dependents4:
   - lowerLimit: null
+    upperLimit: 210000
     rate: 0
 
   - lowerLimit: 210000
+    upperLimit: 300000
     rate: 0.02042
 
   - lowerLimit: 300000
+    upperLimit: 378000
     rate: 0.04084
 
   - lowerLimit: 378000
+    upperLimit: 424000
     rate: 0.06126
 
   - lowerLimit: 424000
+    upperLimit: 444000
     rate: 0.08168
 
   - lowerLimit: 444000
+    upperLimit: 470000
     rate: 0.10210
 
   - lowerLimit: 470000
+    upperLimit: 503000
     rate: 0.12252
 
   - lowerLimit: 503000
+    upperLimit: 534000
     rate: 0.14294
 
   - lowerLimit: 534000
+    upperLimit: 570000
     rate: 0.16336
 
   - lowerLimit: 570000
+    upperLimit: 662000
     rate: 0.18378
 
   - lowerLimit: 662000
+    upperLimit: 768000
     rate: 0.20420
 
   - lowerLimit: 768000
+    upperLimit: 806000
     rate: 0.22462
 
   - lowerLimit: 806000
+    upperLimit: 849000
     rate: 0.24504
 
   - lowerLimit: 849000
+    upperLimit: 896000
     rate: 0.26546
 
   - lowerLimit: 896000
+    upperLimit: 959000
     rate: 0.28588
 
   - lowerLimit: 959000
+    upperLimit: 1036000
     rate: 0.30630
 
   - lowerLimit: 1036000
+    upperLimit: 1409000
     rate: 0.32672
 
   - lowerLimit: 1409000
+    upperLimit: 1555000
     rate: 0.35735
 
   - lowerLimit: 1555000
+    upperLimit: 2716000
     rate: 0.38798
 
   - lowerLimit: 2716000
+    upperLimit: 3622000
     rate: 0.41861
 
   - lowerLimit: 3622000
+    upperLimit: null
     rate: 0.45945
 
 dependents5:
   - lowerLimit: null
+    upperLimit: 243000
     rate: 0
 
   - lowerLimit: 243000
+    upperLimit: 300000
     rate: 0.02042
 
   - lowerLimit: 300000
+    upperLimit: 406000
     rate: 0.04084
 
   - lowerLimit: 406000
+    upperLimit: 450000
     rate: 0.06126
 
   - lowerLimit: 450000
+    upperLimit: 472000
     rate: 0.08168
 
   - lowerLimit: 472000
+    upperLimit: 496000
     rate: 0.10210
 
   - lowerLimit: 496000
+    upperLimit: 525000
     rate: 0.12252
 
   - lowerLimit: 525000
+    upperLimit: 557000
     rate: 0.14294
 
   - lowerLimit: 557000
+    upperLimit: 597000
     rate: 0.16336
 
   - lowerLimit: 597000
+    upperLimit: 677000
     rate: 0.18378
 
   - lowerLimit: 677000
+    upperLimit: 792000
     rate: 0.20420
 
   - lowerLimit: 792000
+    upperLimit: 831000
     rate: 0.22462
 
   - lowerLimit: 831000
+    upperLimit: 875000
     rate: 0.24504
 
   - lowerLimit: 875000
+    upperLimit: 923000
     rate: 0.26546
 
   - lowerLimit: 923000
+    upperLimit: 987000
     rate: 0.28588
 
   - lowerLimit: 987000
+    upperLimit: 1066000
     rate: 0.30630
 
   - lowerLimit: 1066000
+    upperLimit: 1434000
     rate: 0.32672
 
   - lowerLimit: 1434000
+    upperLimit: 1555000
     rate: 0.35735
 
   - lowerLimit: 1555000
+    upperLimit: 2740000
     rate: 0.38798
 
   - lowerLimit: 2740000
+    upperLimit: 3654000
     rate: 0.41861
 
   - lowerLimit: 3654000
+    upperLimit: null
     rate: 0.45945
 
 dependents6:
   - lowerLimit: null
+    upperLimit: 275000
     rate: 0
 
   - lowerLimit: 275000
+    upperLimit: 333000
     rate: 0.02042
 
   - lowerLimit: 333000
+    upperLimit: 431000
     rate: 0.04084
 
   - lowerLimit: 431000
+    upperLimit: 476000
     rate: 0.06126
 
   - lowerLimit: 476000
+    upperLimit: 499000
     rate: 0.08168
 
   - lowerLimit: 499000
+    upperLimit: 521000
     rate: 0.10210
 
   - lowerLimit: 521000
+    upperLimit: 547000
     rate: 0.12252
 
   - lowerLimit: 547000
+    upperLimit: 582000
     rate: 0.14294
 
   - lowerLimit: 582000
+    upperLimit: 623000
     rate: 0.16336
 
   - lowerLimit: 623000
+    upperLimit: 693000
     rate: 0.18378
 
   - lowerLimit: 693000
+    upperLimit: 815000
     rate: 0.20420
 
   - lowerLimit: 815000
+    upperLimit: 856000
     rate: 0.22462
 
   - lowerLimit: 856000
+    upperLimit: 900000
     rate: 0.24504
 
   - lowerLimit: 900000
+    upperLimit: 950000
     rate: 0.26546
 
   - lowerLimit: 950000
+    upperLimit: 1015000
     rate: 0.28588
 
   - lowerLimit: 1015000
+    upperLimit: 1096000
     rate: 0.30630
 
   - lowerLimit: 1096000
+    upperLimit: 1458000
     rate: 0.32672
 
   - lowerLimit: 1458000
+    upperLimit: 1555000
     rate: 0.35735
 
   - lowerLimit: 1555000
+    upperLimit: 2764000
     rate: 0.38798
 
   - lowerLimit: 2764000
+    upperLimit: 3685000
     rate: 0.41861
 
   - lowerLimit: 3685000
+    upperLimit: null
     rate: 0.45945
 
 dependents7:
   - lowerLimit: null
+    upperLimit: 308000
     rate: 0
 
   - lowerLimit: 308000
+    upperLimit: 372000
     rate: 0.02042
 
   - lowerLimit: 372000
+    upperLimit: 456000
     rate: 0.04084
 
   - lowerLimit: 456000
+    upperLimit: 502000
     rate: 0.06126
 
   - lowerLimit: 502000
+    upperLimit: 523000
     rate: 0.08168
 
   - lowerLimit: 523000
+    upperLimit: 545000
     rate: 0.10210
 
   - lowerLimit: 545000
+    upperLimit: 571000
     rate: 0.12252
 
   - lowerLimit: 571000
+    upperLimit: 607000
     rate: 0.14294
 
   - lowerLimit: 607000
+    upperLimit: 650000
     rate: 0.16336
 
   - lowerLimit: 650000
+    upperLimit: 708000
     rate: 0.18378
 
   - lowerLimit: 708000
+    upperLimit: 838000
     rate: 0.20420
 
   - lowerLimit: 838000
+    upperLimit: 880000
     rate: 0.22462
 
   - lowerLimit: 880000
+    upperLimit: 926000
     rate: 0.24504
 
   - lowerLimit: 926000
+    upperLimit: 978000
     rate: 0.26546
 
   - lowerLimit: 978000
+    upperLimit: 1043000
     rate: 0.28588
 
   - lowerLimit: 1043000
+    upperLimit: 1127000
     rate: 0.30630
 
   - lowerLimit: 1127000
+    upperLimit: 1482000
     rate: 0.32672
 
   - lowerLimit: 1482000
+    upperLimit: 1583000
     rate: 0.35735
 
   - lowerLimit: 1583000
+    upperLimit: 2788000
     rate: 0.38798
 
   - lowerLimit: 2788000
+    upperLimit: 3717000
     rate: 0.41861
 
   - lowerLimit: 3717000
+    upperLimit: null
     rate: 0.45945
 
 unknown:
   - lowerLimit: null
+    upperLimit: 222000
     rate: 0.10210
 
   - lowerLimit: 222000
+    upperLimit: 293000
     rate: 0.20420
 
   - lowerLimit: 293000
+    upperLimit: 524000
     rate: 0.30630
 
   - lowerLimit: 524000
+    upperLimit: 1118000
     rate: 0.38798
 
   - lowerLimit: 1118000
+    upperLimit: null
     rate: 0.45945

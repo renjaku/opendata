@@ -5,6 +5,7 @@ metadata:
 
 general:
   - lowerLimit: 0
+    upperLimit: 88000
     dependents:
       - count: 0
         amount: 0
@@ -24,6 +25,7 @@ general:
         amount: 0
 
   - lowerLimit: 88000
+    upperLimit: 89000
     dependents:
       - count: 0
         amount: 130
@@ -43,6 +45,7 @@ general:
         amount: 0
 
   - lowerLimit: 89000
+    upperLimit: 90000
     dependents:
       - count: 0
         amount: 180
@@ -62,6 +65,7 @@ general:
         amount: 0
 
   - lowerLimit: 90000
+    upperLimit: 91000
     dependents:
       - count: 0
         amount: 230
@@ -81,6 +85,7 @@ general:
         amount: 0
 
   - lowerLimit: 91000
+    upperLimit: 92000
     dependents:
       - count: 0
         amount: 290
@@ -100,6 +105,7 @@ general:
         amount: 0
 
   - lowerLimit: 92000
+    upperLimit: 93000
     dependents:
       - count: 0
         amount: 340
@@ -119,6 +125,7 @@ general:
         amount: 0
 
   - lowerLimit: 93000
+    upperLimit: 94000
     dependents:
       - count: 0
         amount: 390
@@ -138,6 +145,7 @@ general:
         amount: 0
 
   - lowerLimit: 94000
+    upperLimit: 95000
     dependents:
       - count: 0
         amount: 440
@@ -157,6 +165,7 @@ general:
         amount: 0
 
   - lowerLimit: 95000
+    upperLimit: 96000
     dependents:
       - count: 0
         amount: 490
@@ -176,6 +185,7 @@ general:
         amount: 0
 
   - lowerLimit: 96000
+    upperLimit: 97000
     dependents:
       - count: 0
         amount: 540
@@ -195,6 +205,7 @@ general:
         amount: 0
 
   - lowerLimit: 97000
+    upperLimit: 98000
     dependents:
       - count: 0
         amount: 590
@@ -214,6 +225,7 @@ general:
         amount: 0
 
   - lowerLimit: 98000
+    upperLimit: 99000
     dependents:
       - count: 0
         amount: 640
@@ -233,6 +245,7 @@ general:
         amount: 0
 
   - lowerLimit: 99000
+    upperLimit: 101000
     dependents:
       - count: 0
         amount: 720
@@ -252,6 +265,7 @@ general:
         amount: 0
 
   - lowerLimit: 101000
+    upperLimit: 103000
     dependents:
       - count: 0
         amount: 830
@@ -271,6 +285,7 @@ general:
         amount: 0
 
   - lowerLimit: 103000
+    upperLimit: 105000
     dependents:
       - count: 0
         amount: 930
@@ -290,6 +305,7 @@ general:
         amount: 0
 
   - lowerLimit: 105000
+    upperLimit: 107000
     dependents:
       - count: 0
         amount: 1030
@@ -309,6 +325,7 @@ general:
         amount: 0
 
   - lowerLimit: 107000
+    upperLimit: 109000
     dependents:
       - count: 0
         amount: 1130
@@ -328,6 +345,7 @@ general:
         amount: 0
 
   - lowerLimit: 109000
+    upperLimit: 111000
     dependents:
       - count: 0
         amount: 1240
@@ -347,6 +365,7 @@ general:
         amount: 0
 
   - lowerLimit: 111000
+    upperLimit: 113000
     dependents:
       - count: 0
         amount: 1340
@@ -366,6 +385,7 @@ general:
         amount: 0
 
   - lowerLimit: 113000
+    upperLimit: 115000
     dependents:
       - count: 0
         amount: 1440
@@ -385,6 +405,7 @@ general:
         amount: 0
 
   - lowerLimit: 115000
+    upperLimit: 117000
     dependents:
       - count: 0
         amount: 1540
@@ -404,6 +425,7 @@ general:
         amount: 0
 
   - lowerLimit: 117000
+    upperLimit: 119000
     dependents:
       - count: 0
         amount: 1640
@@ -423,6 +445,7 @@ general:
         amount: 0
 
   - lowerLimit: 119000
+    upperLimit: 121000
     dependents:
       - count: 0
         amount: 1750
@@ -442,6 +465,7 @@ general:
         amount: 0
 
   - lowerLimit: 121000
+    upperLimit: 123000
     dependents:
       - count: 0
         amount: 1850
@@ -461,6 +485,7 @@ general:
         amount: 0
 
   - lowerLimit: 123000
+    upperLimit: 125000
     dependents:
       - count: 0
         amount: 1950
@@ -480,6 +505,7 @@ general:
         amount: 0
 
   - lowerLimit: 125000
+    upperLimit: 127000
     dependents:
       - count: 0
         amount: 2050
@@ -499,6 +525,7 @@ general:
         amount: 0
 
   - lowerLimit: 127000
+    upperLimit: 129000
     dependents:
       - count: 0
         amount: 2150
@@ -518,6 +545,7 @@ general:
         amount: 0
 
   - lowerLimit: 129000
+    upperLimit: 131000
     dependents:
       - count: 0
         amount: 2260
@@ -537,6 +565,7 @@ general:
         amount: 0
 
   - lowerLimit: 131000
+    upperLimit: 133000
     dependents:
       - count: 0
         amount: 2360
@@ -556,6 +585,7 @@ general:
         amount: 0
 
   - lowerLimit: 133000
+    upperLimit: 135000
     dependents:
       - count: 0
         amount: 2460
@@ -575,6 +605,7 @@ general:
         amount: 0
 
   - lowerLimit: 135000
+    upperLimit: 137000
     dependents:
       - count: 0
         amount: 2550
@@ -594,6 +625,7 @@ general:
         amount: 0
 
   - lowerLimit: 137000
+    upperLimit: 139000
     dependents:
       - count: 0
         amount: 2610
@@ -613,6 +645,7 @@ general:
         amount: 0
 
   - lowerLimit: 139000
+    upperLimit: 141000
     dependents:
       - count: 0
         amount: 2680
@@ -632,6 +665,7 @@ general:
         amount: 0
 
   - lowerLimit: 141000
+    upperLimit: 143000
     dependents:
       - count: 0
         amount: 2740
@@ -651,6 +685,7 @@ general:
         amount: 0
 
   - lowerLimit: 143000
+    upperLimit: 145000
     dependents:
       - count: 0
         amount: 2800
@@ -670,6 +705,7 @@ general:
         amount: 0
 
   - lowerLimit: 145000
+    upperLimit: 147000
     dependents:
       - count: 0
         amount: 2860
@@ -689,6 +725,7 @@ general:
         amount: 0
 
   - lowerLimit: 147000
+    upperLimit: 149000
     dependents:
       - count: 0
         amount: 2920
@@ -708,6 +745,7 @@ general:
         amount: 0
 
   - lowerLimit: 149000
+    upperLimit: 151000
     dependents:
       - count: 0
         amount: 2980
@@ -727,6 +765,7 @@ general:
         amount: 0
 
   - lowerLimit: 151000
+    upperLimit: 153000
     dependents:
       - count: 0
         amount: 3050
@@ -746,6 +785,7 @@ general:
         amount: 0
 
   - lowerLimit: 153000
+    upperLimit: 155000
     dependents:
       - count: 0
         amount: 3120
@@ -765,6 +805,7 @@ general:
         amount: 0
 
   - lowerLimit: 155000
+    upperLimit: 157000
     dependents:
       - count: 0
         amount: 3200
@@ -784,6 +825,7 @@ general:
         amount: 0
 
   - lowerLimit: 157000
+    upperLimit: 159000
     dependents:
       - count: 0
         amount: 3270
@@ -803,6 +845,7 @@ general:
         amount: 0
 
   - lowerLimit: 159000
+    upperLimit: 161000
     dependents:
       - count: 0
         amount: 3340
@@ -822,6 +865,7 @@ general:
         amount: 0
 
   - lowerLimit: 161000
+    upperLimit: 163000
     dependents:
       - count: 0
         amount: 3410
@@ -841,6 +885,7 @@ general:
         amount: 0
 
   - lowerLimit: 163000
+    upperLimit: 165000
     dependents:
       - count: 0
         amount: 3480
@@ -860,6 +905,7 @@ general:
         amount: 0
 
   - lowerLimit: 165000
+    upperLimit: 167000
     dependents:
       - count: 0
         amount: 3550
@@ -879,6 +925,7 @@ general:
         amount: 0
 
   - lowerLimit: 167000
+    upperLimit: 169000
     dependents:
       - count: 0
         amount: 3620
@@ -898,6 +945,7 @@ general:
         amount: 0
 
   - lowerLimit: 169000
+    upperLimit: 171000
     dependents:
       - count: 0
         amount: 3700
@@ -917,6 +965,7 @@ general:
         amount: 0
 
   - lowerLimit: 171000
+    upperLimit: 173000
     dependents:
       - count: 0
         amount: 3770
@@ -936,6 +985,7 @@ general:
         amount: 0
 
   - lowerLimit: 173000
+    upperLimit: 175000
     dependents:
       - count: 0
         amount: 3840
@@ -955,6 +1005,7 @@ general:
         amount: 0
 
   - lowerLimit: 175000
+    upperLimit: 177000
     dependents:
       - count: 0
         amount: 3910
@@ -974,6 +1025,7 @@ general:
         amount: 0
 
   - lowerLimit: 177000
+    upperLimit: 179000
     dependents:
       - count: 0
         amount: 3980
@@ -993,6 +1045,7 @@ general:
         amount: 0
 
   - lowerLimit: 179000
+    upperLimit: 181000
     dependents:
       - count: 0
         amount: 4050
@@ -1012,6 +1065,7 @@ general:
         amount: 0
 
   - lowerLimit: 181000
+    upperLimit: 183000
     dependents:
       - count: 0
         amount: 4120
@@ -1031,6 +1085,7 @@ general:
         amount: 0
 
   - lowerLimit: 183000
+    upperLimit: 185000
     dependents:
       - count: 0
         amount: 4200
@@ -1050,6 +1105,7 @@ general:
         amount: 0
 
   - lowerLimit: 185000
+    upperLimit: 187000
     dependents:
       - count: 0
         amount: 4270
@@ -1069,6 +1125,7 @@ general:
         amount: 0
 
   - lowerLimit: 187000
+    upperLimit: 189000
     dependents:
       - count: 0
         amount: 4340
@@ -1088,6 +1145,7 @@ general:
         amount: 0
 
   - lowerLimit: 189000
+    upperLimit: 191000
     dependents:
       - count: 0
         amount: 4410
@@ -1107,6 +1165,7 @@ general:
         amount: 0
 
   - lowerLimit: 191000
+    upperLimit: 193000
     dependents:
       - count: 0
         amount: 4480
@@ -1126,6 +1185,7 @@ general:
         amount: 0
 
   - lowerLimit: 193000
+    upperLimit: 195000
     dependents:
       - count: 0
         amount: 4550
@@ -1145,6 +1205,7 @@ general:
         amount: 0
 
   - lowerLimit: 195000
+    upperLimit: 197000
     dependents:
       - count: 0
         amount: 4630
@@ -1164,6 +1225,7 @@ general:
         amount: 0
 
   - lowerLimit: 197000
+    upperLimit: 199000
     dependents:
       - count: 0
         amount: 4700
@@ -1183,6 +1245,7 @@ general:
         amount: 0
 
   - lowerLimit: 199000
+    upperLimit: 201000
     dependents:
       - count: 0
         amount: 4770
@@ -1202,6 +1265,7 @@ general:
         amount: 0
 
   - lowerLimit: 201000
+    upperLimit: 203000
     dependents:
       - count: 0
         amount: 4840
@@ -1221,6 +1285,7 @@ general:
         amount: 0
 
   - lowerLimit: 203000
+    upperLimit: 205000
     dependents:
       - count: 0
         amount: 4910
@@ -1240,6 +1305,7 @@ general:
         amount: 0
 
   - lowerLimit: 205000
+    upperLimit: 207000
     dependents:
       - count: 0
         amount: 4980
@@ -1259,6 +1325,7 @@ general:
         amount: 0
 
   - lowerLimit: 207000
+    upperLimit: 209000
     dependents:
       - count: 0
         amount: 5050
@@ -1278,6 +1345,7 @@ general:
         amount: 0
 
   - lowerLimit: 209000
+    upperLimit: 211000
     dependents:
       - count: 0
         amount: 5130
@@ -1297,6 +1365,7 @@ general:
         amount: 0
 
   - lowerLimit: 211000
+    upperLimit: 213000
     dependents:
       - count: 0
         amount: 5200
@@ -1316,6 +1385,7 @@ general:
         amount: 0
 
   - lowerLimit: 213000
+    upperLimit: 215000
     dependents:
       - count: 0
         amount: 5270
@@ -1335,6 +1405,7 @@ general:
         amount: 0
 
   - lowerLimit: 215000
+    upperLimit: 217000
     dependents:
       - count: 0
         amount: 5340
@@ -1354,6 +1425,7 @@ general:
         amount: 0
 
   - lowerLimit: 217000
+    upperLimit: 219000
     dependents:
       - count: 0
         amount: 5410
@@ -1373,6 +1445,7 @@ general:
         amount: 0
 
   - lowerLimit: 219000
+    upperLimit: 221000
     dependents:
       - count: 0
         amount: 5480
@@ -1392,6 +1465,7 @@ general:
         amount: 0
 
   - lowerLimit: 221000
+    upperLimit: 224000
     dependents:
       - count: 0
         amount: 5560
@@ -1411,6 +1485,7 @@ general:
         amount: 0
 
   - lowerLimit: 224000
+    upperLimit: 227000
     dependents:
       - count: 0
         amount: 5680
@@ -1430,6 +1505,7 @@ general:
         amount: 0
 
   - lowerLimit: 227000
+    upperLimit: 230000
     dependents:
       - count: 0
         amount: 5780
@@ -1449,6 +1525,7 @@ general:
         amount: 0
 
   - lowerLimit: 230000
+    upperLimit: 233000
     dependents:
       - count: 0
         amount: 5890
@@ -1468,6 +1545,7 @@ general:
         amount: 0
 
   - lowerLimit: 233000
+    upperLimit: 236000
     dependents:
       - count: 0
         amount: 5990
@@ -1487,6 +1565,7 @@ general:
         amount: 0
 
   - lowerLimit: 236000
+    upperLimit: 239000
     dependents:
       - count: 0
         amount: 6110
@@ -1506,6 +1585,7 @@ general:
         amount: 0
 
   - lowerLimit: 239000
+    upperLimit: 242000
     dependents:
       - count: 0
         amount: 6210
@@ -1525,6 +1605,7 @@ general:
         amount: 0
 
   - lowerLimit: 242000
+    upperLimit: 245000
     dependents:
       - count: 0
         amount: 6320
@@ -1544,6 +1625,7 @@ general:
         amount: 0
 
   - lowerLimit: 245000
+    upperLimit: 248000
     dependents:
       - count: 0
         amount: 6420
@@ -1563,6 +1645,7 @@ general:
         amount: 0
 
   - lowerLimit: 248000
+    upperLimit: 251000
     dependents:
       - count: 0
         amount: 6530
@@ -1582,6 +1665,7 @@ general:
         amount: 0
 
   - lowerLimit: 251000
+    upperLimit: 254000
     dependents:
       - count: 0
         amount: 6640
@@ -1601,6 +1685,7 @@ general:
         amount: 0
 
   - lowerLimit: 254000
+    upperLimit: 257000
     dependents:
       - count: 0
         amount: 6750
@@ -1620,6 +1705,7 @@ general:
         amount: 0
 
   - lowerLimit: 257000
+    upperLimit: 260000
     dependents:
       - count: 0
         amount: 6850
@@ -1639,6 +1725,7 @@ general:
         amount: 0
 
   - lowerLimit: 260000
+    upperLimit: 263000
     dependents:
       - count: 0
         amount: 6960
@@ -1658,6 +1745,7 @@ general:
         amount: 0
 
   - lowerLimit: 263000
+    upperLimit: 266000
     dependents:
       - count: 0
         amount: 7070
@@ -1677,6 +1765,7 @@ general:
         amount: 0
 
   - lowerLimit: 266000
+    upperLimit: 269000
     dependents:
       - count: 0
         amount: 7180
@@ -1696,6 +1785,7 @@ general:
         amount: 0
 
   - lowerLimit: 269000
+    upperLimit: 272000
     dependents:
       - count: 0
         amount: 7280
@@ -1715,6 +1805,7 @@ general:
         amount: 0
 
   - lowerLimit: 272000
+    upperLimit: 275000
     dependents:
       - count: 0
         amount: 7390
@@ -1734,6 +1825,7 @@ general:
         amount: 0
 
   - lowerLimit: 275000
+    upperLimit: 278000
     dependents:
       - count: 0
         amount: 7490
@@ -1753,6 +1845,7 @@ general:
         amount: 0
 
   - lowerLimit: 278000
+    upperLimit: 281000
     dependents:
       - count: 0
         amount: 7610
@@ -1772,6 +1865,7 @@ general:
         amount: 0
 
   - lowerLimit: 281000
+    upperLimit: 284000
     dependents:
       - count: 0
         amount: 7710
@@ -1791,6 +1885,7 @@ general:
         amount: 0
 
   - lowerLimit: 284000
+    upperLimit: 287000
     dependents:
       - count: 0
         amount: 7820
@@ -1810,6 +1905,7 @@ general:
         amount: 0
 
   - lowerLimit: 287000
+    upperLimit: 290000
     dependents:
       - count: 0
         amount: 7920
@@ -1829,6 +1925,7 @@ general:
         amount: 0
 
   - lowerLimit: 290000
+    upperLimit: 293000
     dependents:
       - count: 0
         amount: 8040
@@ -1848,6 +1945,7 @@ general:
         amount: 0
 
   - lowerLimit: 293000
+    upperLimit: 296000
     dependents:
       - count: 0
         amount: 8140
@@ -1867,6 +1965,7 @@ general:
         amount: 0
 
   - lowerLimit: 296000
+    upperLimit: 299000
     dependents:
       - count: 0
         amount: 8250
@@ -1886,6 +1985,7 @@ general:
         amount: 0
 
   - lowerLimit: 299000
+    upperLimit: 302000
     dependents:
       - count: 0
         amount: 8420
@@ -1905,6 +2005,7 @@ general:
         amount: 0
 
   - lowerLimit: 302000
+    upperLimit: 305000
     dependents:
       - count: 0
         amount: 8670
@@ -1924,6 +2025,7 @@ general:
         amount: 0
 
   - lowerLimit: 305000
+    upperLimit: 308000
     dependents:
       - count: 0
         amount: 8910
@@ -1943,6 +2045,7 @@ general:
         amount: 0
 
   - lowerLimit: 308000
+    upperLimit: 311000
     dependents:
       - count: 0
         amount: 9160
@@ -1962,6 +2065,7 @@ general:
         amount: 0
 
   - lowerLimit: 311000
+    upperLimit: 314000
     dependents:
       - count: 0
         amount: 9400
@@ -1981,6 +2085,7 @@ general:
         amount: 0
 
   - lowerLimit: 314000
+    upperLimit: 317000
     dependents:
       - count: 0
         amount: 9650
@@ -2000,6 +2105,7 @@ general:
         amount: 0
 
   - lowerLimit: 317000
+    upperLimit: 320000
     dependents:
       - count: 0
         amount: 9890
@@ -2019,6 +2125,7 @@ general:
         amount: 0
 
   - lowerLimit: 320000
+    upperLimit: 323000
     dependents:
       - count: 0
         amount: 10140
@@ -2038,6 +2145,7 @@ general:
         amount: 0
 
   - lowerLimit: 323000
+    upperLimit: 326000
     dependents:
       - count: 0
         amount: 10380
@@ -2057,6 +2165,7 @@ general:
         amount: 0
 
   - lowerLimit: 326000
+    upperLimit: 329000
     dependents:
       - count: 0
         amount: 10630
@@ -2076,6 +2185,7 @@ general:
         amount: 0
 
   - lowerLimit: 329000
+    upperLimit: 332000
     dependents:
       - count: 0
         amount: 10870
@@ -2095,6 +2205,7 @@ general:
         amount: 0
 
   - lowerLimit: 332000
+    upperLimit: 335000
     dependents:
       - count: 0
         amount: 11120
@@ -2114,6 +2225,7 @@ general:
         amount: 0
 
   - lowerLimit: 335000
+    upperLimit: 338000
     dependents:
       - count: 0
         amount: 11360
@@ -2133,6 +2245,7 @@ general:
         amount: 0
 
   - lowerLimit: 338000
+    upperLimit: 341000
     dependents:
       - count: 0
         amount: 11610
@@ -2152,6 +2265,7 @@ general:
         amount: 0
 
   - lowerLimit: 341000
+    upperLimit: 344000
     dependents:
       - count: 0
         amount: 11850
@@ -2171,6 +2285,7 @@ general:
         amount: 0
 
   - lowerLimit: 344000
+    upperLimit: 347000
     dependents:
       - count: 0
         amount: 12100
@@ -2190,6 +2305,7 @@ general:
         amount: 0
 
   - lowerLimit: 347000
+    upperLimit: 350000
     dependents:
       - count: 0
         amount: 12340
@@ -2209,6 +2325,7 @@ general:
         amount: 0
 
   - lowerLimit: 350000
+    upperLimit: 353000
     dependents:
       - count: 0
         amount: 12590
@@ -2228,6 +2345,7 @@ general:
         amount: 0
 
   - lowerLimit: 353000
+    upperLimit: 356000
     dependents:
       - count: 0
         amount: 12830
@@ -2247,6 +2365,7 @@ general:
         amount: 0
 
   - lowerLimit: 356000
+    upperLimit: 359000
     dependents:
       - count: 0
         amount: 13080
@@ -2266,6 +2385,7 @@ general:
         amount: 0
 
   - lowerLimit: 359000
+    upperLimit: 362000
     dependents:
       - count: 0
         amount: 13320
@@ -2285,6 +2405,7 @@ general:
         amount: 0
 
   - lowerLimit: 362000
+    upperLimit: 365000
     dependents:
       - count: 0
         amount: 13570
@@ -2304,6 +2425,7 @@ general:
         amount: 0
 
   - lowerLimit: 365000
+    upperLimit: 368000
     dependents:
       - count: 0
         amount: 13810
@@ -2323,6 +2445,7 @@ general:
         amount: 0
 
   - lowerLimit: 368000
+    upperLimit: 371000
     dependents:
       - count: 0
         amount: 14060
@@ -2342,6 +2465,7 @@ general:
         amount: 0
 
   - lowerLimit: 371000
+    upperLimit: 374000
     dependents:
       - count: 0
         amount: 14300
@@ -2361,6 +2485,7 @@ general:
         amount: 0
 
   - lowerLimit: 374000
+    upperLimit: 377000
     dependents:
       - count: 0
         amount: 14550
@@ -2380,6 +2505,7 @@ general:
         amount: 100
 
   - lowerLimit: 377000
+    upperLimit: 380000
     dependents:
       - count: 0
         amount: 14790
@@ -2399,6 +2525,7 @@ general:
         amount: 220
 
   - lowerLimit: 380000
+    upperLimit: 383000
     dependents:
       - count: 0
         amount: 15040
@@ -2418,6 +2545,7 @@ general:
         amount: 350
 
   - lowerLimit: 383000
+    upperLimit: 386000
     dependents:
       - count: 0
         amount: 15280
@@ -2437,6 +2565,7 @@ general:
         amount: 470
 
   - lowerLimit: 386000
+    upperLimit: 389000
     dependents:
       - count: 0
         amount: 15530
@@ -2456,6 +2585,7 @@ general:
         amount: 590
 
   - lowerLimit: 389000
+    upperLimit: 392000
     dependents:
       - count: 0
         amount: 15770
@@ -2475,6 +2605,7 @@ general:
         amount: 710
 
   - lowerLimit: 392000
+    upperLimit: 395000
     dependents:
       - count: 0
         amount: 16020
@@ -2494,6 +2625,7 @@ general:
         amount: 840
 
   - lowerLimit: 395000
+    upperLimit: 398000
     dependents:
       - count: 0
         amount: 16260
@@ -2513,6 +2645,7 @@ general:
         amount: 960
 
   - lowerLimit: 398000
+    upperLimit: 401000
     dependents:
       - count: 0
         amount: 16510
@@ -2532,6 +2665,7 @@ general:
         amount: 1080
 
   - lowerLimit: 401000
+    upperLimit: 404000
     dependents:
       - count: 0
         amount: 16750
@@ -2551,6 +2685,7 @@ general:
         amount: 1200
 
   - lowerLimit: 404000
+    upperLimit: 407000
     dependents:
       - count: 0
         amount: 17000
@@ -2570,6 +2705,7 @@ general:
         amount: 1330
 
   - lowerLimit: 407000
+    upperLimit: 410000
     dependents:
       - count: 0
         amount: 17240
@@ -2589,6 +2725,7 @@ general:
         amount: 1450
 
   - lowerLimit: 410000
+    upperLimit: 413000
     dependents:
       - count: 0
         amount: 17490
@@ -2608,6 +2745,7 @@ general:
         amount: 1570
 
   - lowerLimit: 413000
+    upperLimit: 416000
     dependents:
       - count: 0
         amount: 17730
@@ -2627,6 +2765,7 @@ general:
         amount: 1690
 
   - lowerLimit: 416000
+    upperLimit: 419000
     dependents:
       - count: 0
         amount: 17980
@@ -2646,6 +2785,7 @@ general:
         amount: 1820
 
   - lowerLimit: 419000
+    upperLimit: 422000
     dependents:
       - count: 0
         amount: 18220
@@ -2665,6 +2805,7 @@ general:
         amount: 1940
 
   - lowerLimit: 422000
+    upperLimit: 425000
     dependents:
       - count: 0
         amount: 18470
@@ -2684,6 +2825,7 @@ general:
         amount: 2060
 
   - lowerLimit: 425000
+    upperLimit: 428000
     dependents:
       - count: 0
         amount: 18710
@@ -2703,6 +2845,7 @@ general:
         amount: 2180
 
   - lowerLimit: 428000
+    upperLimit: 431000
     dependents:
       - count: 0
         amount: 18960
@@ -2722,6 +2865,7 @@ general:
         amount: 2310
 
   - lowerLimit: 431000
+    upperLimit: 434000
     dependents:
       - count: 0
         amount: 19210
@@ -2741,6 +2885,7 @@ general:
         amount: 2430
 
   - lowerLimit: 434000
+    upperLimit: 437000
     dependents:
       - count: 0
         amount: 19450
@@ -2760,6 +2905,7 @@ general:
         amount: 2550
 
   - lowerLimit: 437000
+    upperLimit: 440000
     dependents:
       - count: 0
         amount: 19700
@@ -2779,6 +2925,7 @@ general:
         amount: 2680
 
   - lowerLimit: 440000
+    upperLimit: 443000
     dependents:
       - count: 0
         amount: 20090
@@ -2798,6 +2945,7 @@ general:
         amount: 2800
 
   - lowerLimit: 443000
+    upperLimit: 446000
     dependents:
       - count: 0
         amount: 20580
@@ -2817,6 +2965,7 @@ general:
         amount: 2920
 
   - lowerLimit: 446000
+    upperLimit: 449000
     dependents:
       - count: 0
         amount: 21070
@@ -2836,6 +2985,7 @@ general:
         amount: 3040
 
   - lowerLimit: 449000
+    upperLimit: 452000
     dependents:
       - count: 0
         amount: 21560
@@ -2855,6 +3005,7 @@ general:
         amount: 3170
 
   - lowerLimit: 452000
+    upperLimit: 455000
     dependents:
       - count: 0
         amount: 22050
@@ -2874,6 +3025,7 @@ general:
         amount: 3290
 
   - lowerLimit: 455000
+    upperLimit: 458000
     dependents:
       - count: 0
         amount: 22540
@@ -2893,6 +3045,7 @@ general:
         amount: 3410
 
   - lowerLimit: 458000
+    upperLimit: 461000
     dependents:
       - count: 0
         amount: 23030
@@ -2912,6 +3065,7 @@ general:
         amount: 3530
 
   - lowerLimit: 461000
+    upperLimit: 464000
     dependents:
       - count: 0
         amount: 23520
@@ -2931,6 +3085,7 @@ general:
         amount: 3660
 
   - lowerLimit: 464000
+    upperLimit: 467000
     dependents:
       - count: 0
         amount: 24010
@@ -2950,6 +3105,7 @@ general:
         amount: 3780
 
   - lowerLimit: 467000
+    upperLimit: 470000
     dependents:
       - count: 0
         amount: 24500
@@ -2969,6 +3125,7 @@ general:
         amount: 3900
 
   - lowerLimit: 470000
+    upperLimit: 473000
     dependents:
       - count: 0
         amount: 24990
@@ -2988,6 +3145,7 @@ general:
         amount: 4020
 
   - lowerLimit: 473000
+    upperLimit: 476000
     dependents:
       - count: 0
         amount: 25480
@@ -3007,6 +3165,7 @@ general:
         amount: 4150
 
   - lowerLimit: 476000
+    upperLimit: 479000
     dependents:
       - count: 0
         amount: 25970
@@ -3026,6 +3185,7 @@ general:
         amount: 4270
 
   - lowerLimit: 479000
+    upperLimit: 482000
     dependents:
       - count: 0
         amount: 26460
@@ -3045,6 +3205,7 @@ general:
         amount: 4390
 
   - lowerLimit: 482000
+    upperLimit: 485000
     dependents:
       - count: 0
         amount: 26950
@@ -3064,6 +3225,7 @@ general:
         amount: 4510
 
   - lowerLimit: 485000
+    upperLimit: 488000
     dependents:
       - count: 0
         amount: 27440
@@ -3083,6 +3245,7 @@ general:
         amount: 4640
 
   - lowerLimit: 488000
+    upperLimit: 491000
     dependents:
       - count: 0
         amount: 27930
@@ -3102,6 +3265,7 @@ general:
         amount: 4760
 
   - lowerLimit: 491000
+    upperLimit: 494000
     dependents:
       - count: 0
         amount: 28420
@@ -3121,6 +3285,7 @@ general:
         amount: 4880
 
   - lowerLimit: 494000
+    upperLimit: 497000
     dependents:
       - count: 0
         amount: 28910
@@ -3140,6 +3305,7 @@ general:
         amount: 5000
 
   - lowerLimit: 497000
+    upperLimit: 500000
     dependents:
       - count: 0
         amount: 29400
@@ -3159,6 +3325,7 @@ general:
         amount: 5130
 
   - lowerLimit: 500000
+    upperLimit: 503000
     dependents:
       - count: 0
         amount: 29890
@@ -3178,6 +3345,7 @@ general:
         amount: 5250
 
   - lowerLimit: 503000
+    upperLimit: 506000
     dependents:
       - count: 0
         amount: 30380
@@ -3197,6 +3365,7 @@ general:
         amount: 5370
 
   - lowerLimit: 506000
+    upperLimit: 509000
     dependents:
       - count: 0
         amount: 30880
@@ -3216,6 +3385,7 @@ general:
         amount: 5490
 
   - lowerLimit: 509000
+    upperLimit: 512000
     dependents:
       - count: 0
         amount: 31370
@@ -3235,6 +3405,7 @@ general:
         amount: 5620
 
   - lowerLimit: 512000
+    upperLimit: 515000
     dependents:
       - count: 0
         amount: 31860
@@ -3254,6 +3425,7 @@ general:
         amount: 5740
 
   - lowerLimit: 515000
+    upperLimit: 518000
     dependents:
       - count: 0
         amount: 32350
@@ -3273,6 +3445,7 @@ general:
         amount: 5860
 
   - lowerLimit: 518000
+    upperLimit: 521000
     dependents:
       - count: 0
         amount: 32840
@@ -3292,6 +3465,7 @@ general:
         amount: 5980
 
   - lowerLimit: 521000
+    upperLimit: 524000
     dependents:
       - count: 0
         amount: 33330
@@ -3311,6 +3485,7 @@ general:
         amount: 6110
 
   - lowerLimit: 524000
+    upperLimit: 527000
     dependents:
       - count: 0
         amount: 33820
@@ -3330,6 +3505,7 @@ general:
         amount: 6230
 
   - lowerLimit: 527000
+    upperLimit: 530000
     dependents:
       - count: 0
         amount: 34310
@@ -3349,6 +3525,7 @@ general:
         amount: 6350
 
   - lowerLimit: 530000
+    upperLimit: 533000
     dependents:
       - count: 0
         amount: 34800
@@ -3368,6 +3545,7 @@ general:
         amount: 6470
 
   - lowerLimit: 533000
+    upperLimit: 536000
     dependents:
       - count: 0
         amount: 35290
@@ -3387,6 +3565,7 @@ general:
         amount: 6600
 
   - lowerLimit: 536000
+    upperLimit: 539000
     dependents:
       - count: 0
         amount: 35780
@@ -3406,6 +3585,7 @@ general:
         amount: 6720
 
   - lowerLimit: 539000
+    upperLimit: 542000
     dependents:
       - count: 0
         amount: 36270
@@ -3425,6 +3605,7 @@ general:
         amount: 6840
 
   - lowerLimit: 542000
+    upperLimit: 545000
     dependents:
       - count: 0
         amount: 36760
@@ -3444,6 +3625,7 @@ general:
         amount: 6960
 
   - lowerLimit: 545000
+    upperLimit: 548000
     dependents:
       - count: 0
         amount: 37250
@@ -3463,6 +3645,7 @@ general:
         amount: 7090
 
   - lowerLimit: 548000
+    upperLimit: 551000
     dependents:
       - count: 0
         amount: 37740
@@ -3482,6 +3665,7 @@ general:
         amount: 7210
 
   - lowerLimit: 551000
+    upperLimit: 554000
     dependents:
       - count: 0
         amount: 38280
@@ -3501,6 +3685,7 @@ general:
         amount: 7350
 
   - lowerLimit: 554000
+    upperLimit: 557000
     dependents:
       - count: 0
         amount: 38830
@@ -3520,6 +3705,7 @@ general:
         amount: 7480
 
   - lowerLimit: 557000
+    upperLimit: 560000
     dependents:
       - count: 0
         amount: 39380
@@ -3539,6 +3725,7 @@ general:
         amount: 7630
 
   - lowerLimit: 560000
+    upperLimit: 563000
     dependents:
       - count: 0
         amount: 39930
@@ -3558,6 +3745,7 @@ general:
         amount: 7760
 
   - lowerLimit: 563000
+    upperLimit: 566000
     dependents:
       - count: 0
         amount: 40480
@@ -3577,6 +3765,7 @@ general:
         amount: 7900
 
   - lowerLimit: 566000
+    upperLimit: 569000
     dependents:
       - count: 0
         amount: 41030
@@ -3596,6 +3785,7 @@ general:
         amount: 8040
 
   - lowerLimit: 569000
+    upperLimit: 572000
     dependents:
       - count: 0
         amount: 41590
@@ -3615,6 +3805,7 @@ general:
         amount: 8180
 
   - lowerLimit: 572000
+    upperLimit: 575000
     dependents:
       - count: 0
         amount: 42140
@@ -3634,6 +3825,7 @@ general:
         amount: 8330
 
   - lowerLimit: 575000
+    upperLimit: 578000
     dependents:
       - count: 0
         amount: 42690
@@ -3653,6 +3845,7 @@ general:
         amount: 8610
 
   - lowerLimit: 578000
+    upperLimit: 581000
     dependents:
       - count: 0
         amount: 43240
@@ -3672,6 +3865,7 @@ general:
         amount: 8880
 
   - lowerLimit: 581000
+    upperLimit: 584000
     dependents:
       - count: 0
         amount: 43790
@@ -3691,6 +3885,7 @@ general:
         amount: 9160
 
   - lowerLimit: 584000
+    upperLimit: 587000
     dependents:
       - count: 0
         amount: 44340
@@ -3710,6 +3905,7 @@ general:
         amount: 9430
 
   - lowerLimit: 587000
+    upperLimit: 590000
     dependents:
       - count: 0
         amount: 44890
@@ -3729,6 +3925,7 @@ general:
         amount: 9710
 
   - lowerLimit: 590000
+    upperLimit: 593000
     dependents:
       - count: 0
         amount: 45440
@@ -3748,6 +3945,7 @@ general:
         amount: 9990
 
   - lowerLimit: 593000
+    upperLimit: 596000
     dependents:
       - count: 0
         amount: 46000
@@ -3767,6 +3965,7 @@ general:
         amount: 10260
 
   - lowerLimit: 596000
+    upperLimit: 599000
     dependents:
       - count: 0
         amount: 46550
@@ -3786,6 +3985,7 @@ general:
         amount: 10540
 
   - lowerLimit: 599000
+    upperLimit: 602000
     dependents:
       - count: 0
         amount: 47100
@@ -3805,6 +4005,7 @@ general:
         amount: 10810
 
   - lowerLimit: 602000
+    upperLimit: 605000
     dependents:
       - count: 0
         amount: 47650
@@ -3824,6 +4025,7 @@ general:
         amount: 11090
 
   - lowerLimit: 605000
+    upperLimit: 608000
     dependents:
       - count: 0
         amount: 48200
@@ -3843,6 +4045,7 @@ general:
         amount: 11360
 
   - lowerLimit: 608000
+    upperLimit: 611000
     dependents:
       - count: 0
         amount: 48750
@@ -3862,6 +4065,7 @@ general:
         amount: 11640
 
   - lowerLimit: 611000
+    upperLimit: 614000
     dependents:
       - count: 0
         amount: 49300
@@ -3881,6 +4085,7 @@ general:
         amount: 11920
 
   - lowerLimit: 614000
+    upperLimit: 617000
     dependents:
       - count: 0
         amount: 49860
@@ -3900,6 +4105,7 @@ general:
         amount: 12190
 
   - lowerLimit: 617000
+    upperLimit: 620000
     dependents:
       - count: 0
         amount: 50410
@@ -3919,6 +4125,7 @@ general:
         amount: 12470
 
   - lowerLimit: 620000
+    upperLimit: 623000
     dependents:
       - count: 0
         amount: 50960
@@ -3938,6 +4145,7 @@ general:
         amount: 12740
 
   - lowerLimit: 623000
+    upperLimit: 626000
     dependents:
       - count: 0
         amount: 51510
@@ -3957,6 +4165,7 @@ general:
         amount: 13020
 
   - lowerLimit: 626000
+    upperLimit: 629000
     dependents:
       - count: 0
         amount: 52060
@@ -3976,6 +4185,7 @@ general:
         amount: 13290
 
   - lowerLimit: 629000
+    upperLimit: 632000
     dependents:
       - count: 0
         amount: 52610
@@ -3995,6 +4205,7 @@ general:
         amount: 13570
 
   - lowerLimit: 632000
+    upperLimit: 635000
     dependents:
       - count: 0
         amount: 53160
@@ -4014,6 +4225,7 @@ general:
         amount: 13840
 
   - lowerLimit: 635000
+    upperLimit: 638000
     dependents:
       - count: 0
         amount: 53710
@@ -4033,6 +4245,7 @@ general:
         amount: 14120
 
   - lowerLimit: 638000
+    upperLimit: 641000
     dependents:
       - count: 0
         amount: 54270
@@ -4052,6 +4265,7 @@ general:
         amount: 14400
 
   - lowerLimit: 641000
+    upperLimit: 644000
     dependents:
       - count: 0
         amount: 54820
@@ -4071,6 +4285,7 @@ general:
         amount: 14670
 
   - lowerLimit: 644000
+    upperLimit: 647000
     dependents:
       - count: 0
         amount: 55370
@@ -4090,6 +4305,7 @@ general:
         amount: 14950
 
   - lowerLimit: 647000
+    upperLimit: 650000
     dependents:
       - count: 0
         amount: 55920
@@ -4109,6 +4325,7 @@ general:
         amount: 15220
 
   - lowerLimit: 650000
+    upperLimit: 653000
     dependents:
       - count: 0
         amount: 56470
@@ -4128,6 +4345,7 @@ general:
         amount: 15500
 
   - lowerLimit: 653000
+    upperLimit: 656000
     dependents:
       - count: 0
         amount: 57020
@@ -4147,6 +4365,7 @@ general:
         amount: 15770
 
   - lowerLimit: 656000
+    upperLimit: 659000
     dependents:
       - count: 0
         amount: 57570
@@ -4166,6 +4385,7 @@ general:
         amount: 16050
 
   - lowerLimit: 659000
+    upperLimit: 662000
     dependents:
       - count: 0
         amount: 58130
@@ -4185,6 +4405,7 @@ general:
         amount: 16330
 
   - lowerLimit: 662000
+    upperLimit: 665000
     dependents:
       - count: 0
         amount: 58680
@@ -4204,6 +4425,7 @@ general:
         amount: 16600
 
   - lowerLimit: 665000
+    upperLimit: 668000
     dependents:
       - count: 0
         amount: 59230
@@ -4223,6 +4445,7 @@ general:
         amount: 16880
 
   - lowerLimit: 668000
+    upperLimit: 671000
     dependents:
       - count: 0
         amount: 59780
@@ -4242,6 +4465,7 @@ general:
         amount: 17150
 
   - lowerLimit: 671000
+    upperLimit: 674000
     dependents:
       - count: 0
         amount: 60330
@@ -4261,6 +4485,7 @@ general:
         amount: 17430
 
   - lowerLimit: 674000
+    upperLimit: 677000
     dependents:
       - count: 0
         amount: 60880
@@ -4280,6 +4505,7 @@ general:
         amount: 17700
 
   - lowerLimit: 677000
+    upperLimit: 680000
     dependents:
       - count: 0
         amount: 61430
@@ -4299,6 +4525,7 @@ general:
         amount: 17980
 
   - lowerLimit: 680000
+    upperLimit: 683000
     dependents:
       - count: 0
         amount: 61980
@@ -4318,6 +4545,7 @@ general:
         amount: 18260
 
   - lowerLimit: 683000
+    upperLimit: 686000
     dependents:
       - count: 0
         amount: 62540
@@ -4337,6 +4565,7 @@ general:
         amount: 18530
 
   - lowerLimit: 686000
+    upperLimit: 689000
     dependents:
       - count: 0
         amount: 63090
@@ -4356,6 +4585,7 @@ general:
         amount: 18810
 
   - lowerLimit: 689000
+    upperLimit: 692000
     dependents:
       - count: 0
         amount: 63640
@@ -4375,6 +4605,7 @@ general:
         amount: 19080
 
   - lowerLimit: 692000
+    upperLimit: 695000
     dependents:
       - count: 0
         amount: 64190
@@ -4394,6 +4625,7 @@ general:
         amount: 19360
 
   - lowerLimit: 695000
+    upperLimit: 698000
     dependents:
       - count: 0
         amount: 64740
@@ -4413,6 +4645,7 @@ general:
         amount: 19630
 
   - lowerLimit: 698000
+    upperLimit: 701000
     dependents:
       - count: 0
         amount: 65290
@@ -4432,6 +4665,7 @@ general:
         amount: 20030
 
   - lowerLimit: 701000
+    upperLimit: 704000
     dependents:
       - count: 0
         amount: 65840
@@ -4451,6 +4685,7 @@ general:
         amount: 20580
 
   - lowerLimit: 704000
+    upperLimit: 707000
     dependents:
       - count: 0
         amount: 66400
@@ -4470,6 +4705,7 @@ general:
         amount: 21130
 
   - lowerLimit: 707000
+    upperLimit: 710000
     dependents:
       - count: 0
         amount: 66960
@@ -4489,6 +4725,7 @@ general:
         amount: 21690
 
   - lowerLimit: 710000
+    upperLimit: 713000
     dependents:
       - count: 0
         amount: 67570
@@ -4508,6 +4745,7 @@ general:
         amount: 22300
 
   - lowerLimit: 713000
+    upperLimit: 716000
     dependents:
       - count: 0
         amount: 68180
@@ -4527,6 +4765,7 @@ general:
         amount: 22910
 
   - lowerLimit: 716000
+    upperLimit: 719000
     dependents:
       - count: 0
         amount: 68790
@@ -4546,6 +4785,7 @@ general:
         amount: 23520
 
   - lowerLimit: 719000
+    upperLimit: 722000
     dependents:
       - count: 0
         amount: 69410
@@ -4565,6 +4805,7 @@ general:
         amount: 24140
 
   - lowerLimit: 722000
+    upperLimit: 725000
     dependents:
       - count: 0
         amount: 70020
@@ -4584,6 +4825,7 @@ general:
         amount: 24750
 
   - lowerLimit: 725000
+    upperLimit: 728000
     dependents:
       - count: 0
         amount: 70630
@@ -4603,6 +4845,7 @@ general:
         amount: 25360
 
   - lowerLimit: 728000
+    upperLimit: 731000
     dependents:
       - count: 0
         amount: 71250
@@ -4622,6 +4865,7 @@ general:
         amount: 25970
 
   - lowerLimit: 731000
+    upperLimit: 734000
     dependents:
       - count: 0
         amount: 71860
@@ -4641,6 +4885,7 @@ general:
         amount: 26590
 
   - lowerLimit: 734000
+    upperLimit: 737000
     dependents:
       - count: 0
         amount: 72470
@@ -4660,6 +4905,7 @@ general:
         amount: 27200
 
   - lowerLimit: 737000
+    upperLimit: 740000
     dependents:
       - count: 0
         amount: 73080
@@ -4679,6 +4925,7 @@ general:
         amount: 27810
 
   - lowerLimit: 740000
+    upperLimit: 780000
     dependents:
       - count: 0
         amount: 73390
@@ -4699,6 +4946,7 @@ general:
     overLowerLimitRate: 0.2042
 
   - lowerLimit: 780000
+    upperLimit: 950000
     dependents:
       - count: 0
         amount: 81560
@@ -4719,6 +4967,7 @@ general:
     overLowerLimitRate: 0.23483
 
   - lowerLimit: 950000
+    upperLimit: 1700000
     dependents:
       - count: 0
         amount: 121480
@@ -4739,6 +4988,7 @@ general:
     overLowerLimitRate: 0.33693
 
   - lowerLimit: 1700000
+    upperLimit: 2170000
     dependents:
       - count: 0
         amount: 374180
@@ -4759,6 +5009,7 @@ general:
     overLowerLimitRate: 0.4084
 
   - lowerLimit: 2170000
+    upperLimit: 2210000
     dependents:
       - count: 0
         amount: 571570
@@ -4779,6 +5030,7 @@ general:
     overLowerLimitRate: 0.4084
 
   - lowerLimit: 2210000
+    upperLimit: 2250000
     dependents:
       - count: 0
         amount: 593340
@@ -4799,6 +5051,7 @@ general:
     overLowerLimitRate: 0.4084
 
   - lowerLimit: 2250000
+    upperLimit: 3500000
     dependents:
       - count: 0
         amount: 615120
@@ -4819,6 +5072,7 @@ general:
     overLowerLimitRate: 0.4084
 
   - lowerLimit: 3500000
+    upperLimit: null
     dependents:
       - count: 0
         amount: 1125620
@@ -4840,748 +5094,996 @@ general:
 
 default:
   - lowerLimit: 0
+    upperLimit: 88000
     amount: 0
     overLowerLimitRate: 0.03063
 
   - lowerLimit: 88000
+    upperLimit: 89000
     amount: 3200
 
   - lowerLimit: 89000
+    upperLimit: 90000
     amount: 3200
 
   - lowerLimit: 90000
+    upperLimit: 91000
     amount: 3200
 
   - lowerLimit: 91000
+    upperLimit: 92000
     amount: 3200
 
   - lowerLimit: 92000
+    upperLimit: 93000
     amount: 3300
 
   - lowerLimit: 93000
+    upperLimit: 94000
     amount: 3300
 
   - lowerLimit: 94000
+    upperLimit: 95000
     amount: 3300
 
   - lowerLimit: 95000
+    upperLimit: 96000
     amount: 3400
 
   - lowerLimit: 96000
+    upperLimit: 97000
     amount: 3400
 
   - lowerLimit: 97000
+    upperLimit: 98000
     amount: 3500
 
   - lowerLimit: 98000
+    upperLimit: 99000
     amount: 3500
 
   - lowerLimit: 99000
+    upperLimit: 101000
     amount: 3600
 
   - lowerLimit: 101000
+    upperLimit: 103000
     amount: 3600
 
   - lowerLimit: 103000
+    upperLimit: 105000
     amount: 3700
 
   - lowerLimit: 105000
+    upperLimit: 107000
     amount: 3800
 
   - lowerLimit: 107000
+    upperLimit: 109000
     amount: 3800
 
   - lowerLimit: 109000
+    upperLimit: 111000
     amount: 3900
 
   - lowerLimit: 111000
+    upperLimit: 113000
     amount: 4000
 
   - lowerLimit: 113000
+    upperLimit: 115000
     amount: 4100
 
   - lowerLimit: 115000
+    upperLimit: 117000
     amount: 4100
 
   - lowerLimit: 117000
+    upperLimit: 119000
     amount: 4200
 
   - lowerLimit: 119000
+    upperLimit: 121000
     amount: 4300
 
   - lowerLimit: 121000
+    upperLimit: 123000
     amount: 4500
 
   - lowerLimit: 123000
+    upperLimit: 125000
     amount: 4800
 
   - lowerLimit: 125000
+    upperLimit: 127000
     amount: 5100
 
   - lowerLimit: 127000
+    upperLimit: 129000
     amount: 5400
 
   - lowerLimit: 129000
+    upperLimit: 131000
     amount: 5700
 
   - lowerLimit: 131000
+    upperLimit: 133000
     amount: 6000
 
   - lowerLimit: 133000
+    upperLimit: 135000
     amount: 6300
 
   - lowerLimit: 135000
+    upperLimit: 137000
     amount: 6600
 
   - lowerLimit: 137000
+    upperLimit: 139000
     amount: 6800
 
   - lowerLimit: 139000
+    upperLimit: 141000
     amount: 7100
 
   - lowerLimit: 141000
+    upperLimit: 143000
     amount: 7500
 
   - lowerLimit: 143000
+    upperLimit: 145000
     amount: 7800
 
   - lowerLimit: 145000
+    upperLimit: 147000
     amount: 8100
 
   - lowerLimit: 147000
+    upperLimit: 149000
     amount: 8400
 
   - lowerLimit: 149000
+    upperLimit: 151000
     amount: 8700
 
   - lowerLimit: 151000
+    upperLimit: 153000
     amount: 9000
 
   - lowerLimit: 153000
+    upperLimit: 155000
     amount: 9300
 
   - lowerLimit: 155000
+    upperLimit: 157000
     amount: 9600
 
   - lowerLimit: 157000
+    upperLimit: 159000
     amount: 9900
 
   - lowerLimit: 159000
+    upperLimit: 161000
     amount: 10200
 
   - lowerLimit: 161000
+    upperLimit: 163000
     amount: 10500
 
   - lowerLimit: 163000
+    upperLimit: 165000
     amount: 10800
 
   - lowerLimit: 165000
+    upperLimit: 167000
     amount: 11100
 
   - lowerLimit: 167000
+    upperLimit: 169000
     amount: 11400
 
   - lowerLimit: 169000
+    upperLimit: 171000
     amount: 11700
 
   - lowerLimit: 171000
+    upperLimit: 173000
     amount: 12000
 
   - lowerLimit: 173000
+    upperLimit: 175000
     amount: 12400
 
   - lowerLimit: 175000
+    upperLimit: 177000
     amount: 12700
 
   - lowerLimit: 177000
+    upperLimit: 179000
     amount: 13200
 
   - lowerLimit: 179000
+    upperLimit: 181000
     amount: 13900
 
   - lowerLimit: 181000
+    upperLimit: 183000
     amount: 14600
 
   - lowerLimit: 183000
+    upperLimit: 185000
     amount: 15300
 
   - lowerLimit: 185000
+    upperLimit: 187000
     amount: 16000
 
   - lowerLimit: 187000
+    upperLimit: 189000
     amount: 16700
 
   - lowerLimit: 189000
+    upperLimit: 191000
     amount: 17500
 
   - lowerLimit: 191000
+    upperLimit: 193000
     amount: 18100
 
   - lowerLimit: 193000
+    upperLimit: 195000
     amount: 18800
 
   - lowerLimit: 195000
+    upperLimit: 197000
     amount: 19500
 
   - lowerLimit: 197000
+    upperLimit: 199000
     amount: 20200
 
   - lowerLimit: 199000
+    upperLimit: 201000
     amount: 20900
 
   - lowerLimit: 201000
+    upperLimit: 203000
     amount: 21500
 
   - lowerLimit: 203000
+    upperLimit: 205000
     amount: 22200
 
   - lowerLimit: 205000
+    upperLimit: 207000
     amount: 22700
 
   - lowerLimit: 207000
+    upperLimit: 209000
     amount: 23300
 
   - lowerLimit: 209000
+    upperLimit: 211000
     amount: 23900
 
   - lowerLimit: 211000
+    upperLimit: 213000
     amount: 24400
 
   - lowerLimit: 213000
+    upperLimit: 215000
     amount: 25000
 
   - lowerLimit: 215000
+    upperLimit: 217000
     amount: 25500
 
   - lowerLimit: 217000
+    upperLimit: 219000
     amount: 26100
 
   - lowerLimit: 219000
+    upperLimit: 221000
     amount: 26800
 
   - lowerLimit: 221000
+    upperLimit: 224000
     amount: 27400
 
   - lowerLimit: 224000
+    upperLimit: 227000
     amount: 28400
 
   - lowerLimit: 227000
+    upperLimit: 230000
     amount: 29300
 
   - lowerLimit: 230000
+    upperLimit: 233000
     amount: 30300
 
   - lowerLimit: 233000
+    upperLimit: 236000
     amount: 31300
 
   - lowerLimit: 236000
+    upperLimit: 239000
     amount: 32400
 
   - lowerLimit: 239000
+    upperLimit: 242000
     amount: 33400
 
   - lowerLimit: 242000
+    upperLimit: 245000
     amount: 34400
 
   - lowerLimit: 245000
+    upperLimit: 248000
     amount: 35400
 
   - lowerLimit: 248000
+    upperLimit: 251000
     amount: 36400
 
   - lowerLimit: 251000
+    upperLimit: 254000
     amount: 37500
 
   - lowerLimit: 254000
+    upperLimit: 257000
     amount: 38500
 
   - lowerLimit: 257000
+    upperLimit: 260000
     amount: 39400
 
   - lowerLimit: 260000
+    upperLimit: 263000
     amount: 40400
 
   - lowerLimit: 263000
+    upperLimit: 266000
     amount: 41500
 
   - lowerLimit: 266000
+    upperLimit: 269000
     amount: 42500
 
   - lowerLimit: 269000
+    upperLimit: 272000
     amount: 43500
 
   - lowerLimit: 272000
+    upperLimit: 275000
     amount: 44500
 
   - lowerLimit: 275000
+    upperLimit: 278000
     amount: 45500
 
   - lowerLimit: 278000
+    upperLimit: 281000
     amount: 46600
 
   - lowerLimit: 281000
+    upperLimit: 284000
     amount: 47600
 
   - lowerLimit: 284000
+    upperLimit: 287000
     amount: 48600
 
   - lowerLimit: 287000
+    upperLimit: 290000
     amount: 49700
 
   - lowerLimit: 290000
+    upperLimit: 293000
     amount: 50900
 
   - lowerLimit: 293000
+    upperLimit: 296000
     amount: 52100
 
   - lowerLimit: 296000
+    upperLimit: 299000
     amount: 52900
 
   - lowerLimit: 299000
+    upperLimit: 302000
     amount: 53700
 
   - lowerLimit: 302000
+    upperLimit: 305000
     amount: 54500
 
   - lowerLimit: 305000
+    upperLimit: 308000
     amount: 55200
 
   - lowerLimit: 308000
+    upperLimit: 311000
     amount: 56100
 
   - lowerLimit: 311000
+    upperLimit: 314000
     amount: 56900
 
   - lowerLimit: 314000
+    upperLimit: 317000
     amount: 57800
 
   - lowerLimit: 317000
+    upperLimit: 320000
     amount: 58800
 
   - lowerLimit: 320000
+    upperLimit: 323000
     amount: 59800
 
   - lowerLimit: 323000
+    upperLimit: 326000
     amount: 60900
 
   - lowerLimit: 326000
+    upperLimit: 329000
     amount: 61900
 
   - lowerLimit: 329000
+    upperLimit: 332000
     amount: 62900
 
   - lowerLimit: 332000
+    upperLimit: 335000
     amount: 63900
 
   - lowerLimit: 335000
+    upperLimit: 338000
     amount: 64900
 
   - lowerLimit: 338000
+    upperLimit: 341000
     amount: 66000
 
   - lowerLimit: 341000
+    upperLimit: 344000
     amount: 67000
 
   - lowerLimit: 344000
+    upperLimit: 347000
     amount: 68000
 
   - lowerLimit: 347000
+    upperLimit: 350000
     amount: 69000
 
   - lowerLimit: 350000
+    upperLimit: 353000
     amount: 70000
 
   - lowerLimit: 353000
+    upperLimit: 356000
     amount: 71100
 
   - lowerLimit: 356000
+    upperLimit: 359000
     amount: 72100
 
   - lowerLimit: 359000
+    upperLimit: 362000
     amount: 73100
 
   - lowerLimit: 362000
+    upperLimit: 365000
     amount: 74200
 
   - lowerLimit: 365000
+    upperLimit: 368000
     amount: 75200
 
   - lowerLimit: 368000
+    upperLimit: 371000
     amount: 76200
 
   - lowerLimit: 371000
+    upperLimit: 374000
     amount: 77100
 
   - lowerLimit: 374000
+    upperLimit: 377000
     amount: 78100
 
   - lowerLimit: 377000
+    upperLimit: 380000
     amount: 79000
 
   - lowerLimit: 380000
+    upperLimit: 383000
     amount: 79900
 
   - lowerLimit: 383000
+    upperLimit: 386000
     amount: 81400
 
   - lowerLimit: 386000
+    upperLimit: 389000
     amount: 83100
 
   - lowerLimit: 389000
+    upperLimit: 392000
     amount: 84700
 
   - lowerLimit: 392000
+    upperLimit: 395000
     amount: 86500
 
   - lowerLimit: 395000
+    upperLimit: 398000
     amount: 88200
 
   - lowerLimit: 398000
+    upperLimit: 401000
     amount: 89800
 
   - lowerLimit: 401000
+    upperLimit: 404000
     amount: 91600
 
   - lowerLimit: 404000
+    upperLimit: 407000
     amount: 93300
 
   - lowerLimit: 407000
+    upperLimit: 410000
     amount: 95000
 
   - lowerLimit: 410000
+    upperLimit: 413000
     amount: 96700
 
   - lowerLimit: 413000
+    upperLimit: 416000
     amount: 98300
 
   - lowerLimit: 416000
+    upperLimit: 419000
     amount: 100100
 
   - lowerLimit: 419000
+    upperLimit: 422000
     amount: 101800
 
   - lowerLimit: 422000
+    upperLimit: 425000
     amount: 103400
 
   - lowerLimit: 425000
+    upperLimit: 428000
     amount: 105200
 
   - lowerLimit: 428000
+    upperLimit: 431000
     amount: 106900
 
   - lowerLimit: 431000
+    upperLimit: 434000
     amount: 108500
 
   - lowerLimit: 434000
+    upperLimit: 437000
     amount: 110300
 
   - lowerLimit: 437000
+    upperLimit: 440000
     amount: 112000
 
   - lowerLimit: 440000
+    upperLimit: 443000
     amount: 113600
 
   - lowerLimit: 443000
+    upperLimit: 446000
     amount: 115400
 
   - lowerLimit: 446000
+    upperLimit: 449000
     amount: 117100
 
   - lowerLimit: 449000
+    upperLimit: 452000
     amount: 118700
 
   - lowerLimit: 452000
+    upperLimit: 455000
     amount: 120500
 
   - lowerLimit: 455000
+    upperLimit: 458000
     amount: 122200
 
   - lowerLimit: 458000
+    upperLimit: 461000
     amount: 123800
 
   - lowerLimit: 461000
+    upperLimit: 464000
     amount: 125600
 
   - lowerLimit: 464000
+    upperLimit: 467000
     amount: 127300
 
   - lowerLimit: 467000
+    upperLimit: 470000
     amount: 129000
 
   - lowerLimit: 470000
+    upperLimit: 473000
     amount: 130700
 
   - lowerLimit: 473000
+    upperLimit: 476000
     amount: 132300
 
   - lowerLimit: 476000
+    upperLimit: 479000
     amount: 134000
 
   - lowerLimit: 479000
+    upperLimit: 482000
     amount: 135600
 
   - lowerLimit: 482000
+    upperLimit: 485000
     amount: 137200
 
   - lowerLimit: 485000
+    upperLimit: 488000
     amount: 138800
 
   - lowerLimit: 488000
+    upperLimit: 491000
     amount: 140400
 
   - lowerLimit: 491000
+    upperLimit: 494000
     amount: 142000
 
   - lowerLimit: 494000
+    upperLimit: 497000
     amount: 143700
 
   - lowerLimit: 497000
+    upperLimit: 500000
     amount: 145200
 
   - lowerLimit: 500000
+    upperLimit: 503000
     amount: 146800
 
   - lowerLimit: 503000
+    upperLimit: 506000
     amount: 148500
 
   - lowerLimit: 506000
+    upperLimit: 509000
     amount: 150100
 
   - lowerLimit: 509000
+    upperLimit: 512000
     amount: 151600
 
   - lowerLimit: 512000
+    upperLimit: 515000
     amount: 153300
 
   - lowerLimit: 515000
+    upperLimit: 518000
     amount: 154900
 
   - lowerLimit: 518000
+    upperLimit: 521000
     amount: 156500
 
   - lowerLimit: 521000
+    upperLimit: 524000
     amount: 158100
 
   - lowerLimit: 524000
+    upperLimit: 527000
     amount: 159600
 
   - lowerLimit: 527000
+    upperLimit: 530000
     amount: 161000
 
   - lowerLimit: 530000
+    upperLimit: 533000
     amount: 162500
 
   - lowerLimit: 533000
+    upperLimit: 536000
     amount: 164000
 
   - lowerLimit: 536000
+    upperLimit: 539000
     amount: 165400
 
   - lowerLimit: 539000
+    upperLimit: 542000
     amount: 166900
 
   - lowerLimit: 542000
+    upperLimit: 545000
     amount: 168400
 
   - lowerLimit: 545000
+    upperLimit: 548000
     amount: 169900
 
   - lowerLimit: 548000
+    upperLimit: 551000
     amount: 171300
 
   - lowerLimit: 551000
+    upperLimit: 554000
     amount: 172800
 
   - lowerLimit: 554000
+    upperLimit: 557000
     amount: 174300
 
   - lowerLimit: 557000
+    upperLimit: 560000
     amount: 175700
 
   - lowerLimit: 560000
+    upperLimit: 563000
     amount: 177200
 
   - lowerLimit: 563000
+    upperLimit: 566000
     amount: 178700
 
   - lowerLimit: 566000
+    upperLimit: 569000
     amount: 180100
 
   - lowerLimit: 569000
+    upperLimit: 572000
     amount: 181600
 
   - lowerLimit: 572000
+    upperLimit: 575000
     amount: 183100
 
   - lowerLimit: 575000
+    upperLimit: 578000
     amount: 184600
 
   - lowerLimit: 578000
+    upperLimit: 581000
     amount: 186000
 
   - lowerLimit: 581000
+    upperLimit: 584000
     amount: 187500
 
   - lowerLimit: 584000
+    upperLimit: 587000
     amount: 189000
 
   - lowerLimit: 587000
+    upperLimit: 590000
     amount: 190400
 
   - lowerLimit: 590000
+    upperLimit: 593000
     amount: 191900
 
   - lowerLimit: 593000
+    upperLimit: 596000
     amount: 193400
 
   - lowerLimit: 596000
+    upperLimit: 599000
     amount: 194800
 
   - lowerLimit: 599000
+    upperLimit: 602000
     amount: 196300
 
   - lowerLimit: 602000
+    upperLimit: 605000
     amount: 197800
 
   - lowerLimit: 605000
+    upperLimit: 608000
     amount: 199300
 
   - lowerLimit: 608000
+    upperLimit: 611000
     amount: 200700
 
   - lowerLimit: 611000
+    upperLimit: 614000
     amount: 202200
 
   - lowerLimit: 614000
+    upperLimit: 617000
     amount: 203700
 
   - lowerLimit: 617000
+    upperLimit: 620000
     amount: 205100
 
   - lowerLimit: 620000
+    upperLimit: 623000
     amount: 206700
 
   - lowerLimit: 623000
+    upperLimit: 626000
     amount: 208100
 
   - lowerLimit: 626000
+    upperLimit: 629000
     amount: 209500
 
   - lowerLimit: 629000
+    upperLimit: 632000
     amount: 211000
 
   - lowerLimit: 632000
+    upperLimit: 635000
     amount: 212500
 
   - lowerLimit: 635000
+    upperLimit: 638000
     amount: 214000
 
   - lowerLimit: 638000
+    upperLimit: 641000
     amount: 214900
 
   - lowerLimit: 641000
+    upperLimit: 644000
     amount: 215900
 
   - lowerLimit: 644000
+    upperLimit: 647000
     amount: 217000
 
   - lowerLimit: 647000
+    upperLimit: 650000
     amount: 218000
 
   - lowerLimit: 650000
+    upperLimit: 653000
     amount: 219000
 
   - lowerLimit: 653000
+    upperLimit: 656000
     amount: 220000
 
   - lowerLimit: 656000
+    upperLimit: 659000
     amount: 221000
 
   - lowerLimit: 659000
+    upperLimit: 662000
     amount: 222100
 
   - lowerLimit: 662000
+    upperLimit: 665000
     amount: 223100
 
   - lowerLimit: 665000
+    upperLimit: 668000
     amount: 224100
 
   - lowerLimit: 668000
+    upperLimit: 671000
     amount: 225000
 
   - lowerLimit: 671000
+    upperLimit: 674000
     amount: 226000
 
   - lowerLimit: 674000
+    upperLimit: 677000
     amount: 227100
 
   - lowerLimit: 677000
+    upperLimit: 680000
     amount: 228100
 
   - lowerLimit: 680000
+    upperLimit: 683000
     amount: 229100
 
   - lowerLimit: 683000
+    upperLimit: 686000
     amount: 230400
 
   - lowerLimit: 686000
+    upperLimit: 689000
     amount: 232100
 
   - lowerLimit: 689000
+    upperLimit: 692000
     amount: 233600
 
   - lowerLimit: 692000
+    upperLimit: 695000
     amount: 235100
 
   - lowerLimit: 695000
+    upperLimit: 698000
     amount: 236700
 
   - lowerLimit: 698000
+    upperLimit: 701000
     amount: 238200
 
   - lowerLimit: 701000
+    upperLimit: 704000
     amount: 239700
 
   - lowerLimit: 704000
+    upperLimit: 707000
     amount: 241300
 
   - lowerLimit: 707000
+    upperLimit: 710000
     amount: 242900
 
   - lowerLimit: 710000
+    upperLimit: 713000
     amount: 244400
 
   - lowerLimit: 713000
+    upperLimit: 716000
     amount: 246000
 
   - lowerLimit: 716000
+    upperLimit: 719000
     amount: 247500
 
   - lowerLimit: 719000
+    upperLimit: 722000
     amount: 249000
 
   - lowerLimit: 722000
+    upperLimit: 725000
     amount: 250600
 
   - lowerLimit: 725000
+    upperLimit: 728000
     amount: 252200
 
   - lowerLimit: 728000
+    upperLimit: 731000
     amount: 253700
 
   - lowerLimit: 731000
+    upperLimit: 734000
     amount: 255300
 
   - lowerLimit: 734000
+    upperLimit: 737000
     amount: 256800
 
   - lowerLimit: 737000
+    upperLimit: 740000
     amount: 258300
 
   - lowerLimit: 740000
+    upperLimit: 1700000
     amount: 259800
     overLowerLimitRate: 0.4084
 
   - lowerLimit: 1700000
+    upperLimit: null
     amount: 651900
     overLowerLimitRate: 0.45945
