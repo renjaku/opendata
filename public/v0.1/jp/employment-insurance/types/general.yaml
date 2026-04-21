@@ -3,23 +3,23 @@ name: 一般
 rateDefinitions:
   - start: 2023-04
     end: 2025-04
-    unemploymentBenefits:
+    unemploymentChildcareBenefit:
       employeeRate: "0.006"
       employerRate: "0.006"
-    employmentPrograms:
+    employmentProgram:
       employerRate: "0.0035"
 
   - start: 2025-04
     end: 2026-04
-    unemploymentBenefits:
+    unemploymentChildcareBenefit:
       employeeRate: "0.0055"
       employerRate: "0.0055"
-    employmentPrograms:
+    employmentProgram:
       employerRate: "0.0035"
 
   - start: 2026-04
-    unemploymentBenefits:
+    unemploymentChildcareBenefit:
       employeeRate: "0.005"
       employerRate: "0.005"
-    employmentPrograms:
+    employmentProgram:
       employerRate: "0.0035"
