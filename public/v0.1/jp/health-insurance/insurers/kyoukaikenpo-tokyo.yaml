@@ -2,45 +2,54 @@ name: 協会けんぽ東京都
 rateDefinitions:
   - start: 2024-03
     end: 2025-03
-    employee:
-      basicHealthRate: "0.0328"
-      specificHealthRate: "0.0171"
-      careRate: "0.008"
-    employer:
-      basicHealthRate: "0.0328"
-      specificHealthRate: "0.0171"
-      careRate: "0.008"
+    healthInsurance:
+      basic:
+        employeeRate: "0.0328"
+        employerRate: "0.0328"
+      specific:
+        employeeRate: "0.0171"
+        employerRate: "0.0171"
+    careInsurance:
+      employeeRate: "0.008"
+      employerRate: "0.008"
 
   - start: 2025-03
     end: 2026-03
-    employee:
-      basicHealthRate: "0.03265"
-      specificHealthRate: "0.0169"
-      careRate: "0.00795"
-    employer:
-      basicHealthRate: "0.03265"
-      specificHealthRate: "0.0169"
-      careRate: "0.00795"
+    healthInsurance:
+      basic:
+        employeeRate: "0.03265"
+        employerRate: "0.03265"
+      specific:
+        employeeRate: "0.0169"
+        employerRate: "0.0169"
+    careInsurance:
+      employeeRate: "0.00795"
+      employerRate: "0.00795"
 
   - start: 2026-03
     end: 2026-04
-    employee:
-      basicHealthRate: "0.03305"
-      specificHealthRate: "0.0162"
-      careRate: "0.0081"
-    employer:
-      basicHealthRate: "0.03305"
-      specificHealthRate: "0.0162"
-      careRate: "0.0081"
+    healthInsurance:
+      basic:
+        employeeRate: "0.03305"
+        employerRate: "0.03305"
+      specific:
+        employeeRate: "0.0162"
+        employerRate: "0.0162"
+    careInsurance:
+      employeeRate: "0.0081"
+      employerRate: "0.0081"
 
   - start: 2026-04
-    employee:
-      basicHealthRate: "0.03305"
-      specificHealthRate: "0.0162"
-      careRate: "0.0081"
-      childcareSupportRate: "0.00115"
-    employer:
-      basicHealthRate: "0.03305"
-      specificHealthRate: "0.0162"
-      careRate: "0.0081"
-      childcareSupportRate: "0.00115"
+    healthInsurance:
+      basic:
+        employeeRate: "0.03305"
+        employerRate: "0.03305"
+      specific:
+        employeeRate: "0.0162"
+        employerRate: "0.0162"
+    careInsurance:
+      employeeRate: "0.0081"
+      employerRate: "0.0081"
+    childcareSupport:
+      employeeRate: "0.00115"
+      employerRate: "0.00115"

@@ -3,23 +3,23 @@ name: 一般
 rateDefinitions:
   - start: 2023-04
     end: 2025-04
-    employee:
-      unemploymentBenefitsRate: "0.006"
-    employer:
-      unemploymentBenefitsRate: "0.006"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.006"
+      employerRate: "0.006"
+    employmentPrograms:
+      employerRate: "0.0035"
 
   - start: 2025-04
     end: 2026-04
-    employee:
-      unemploymentBenefitsRate: "0.0055"
-    employer:
-      unemploymentBenefitsRate: "0.0055"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.0055"
+      employerRate: "0.0055"
+    employmentPrograms:
+      employerRate: "0.0035"
 
   - start: 2026-04
-    employee:
-      unemploymentBenefitsRate: "0.005"
-    employer:
-      unemploymentBenefitsRate: "0.005"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.005"
+      employerRate: "0.005"
+    employmentPrograms:
+      employerRate: "0.0035"

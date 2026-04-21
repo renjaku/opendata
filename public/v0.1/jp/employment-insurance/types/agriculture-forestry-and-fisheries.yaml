@@ -4,23 +4,23 @@ note: 園芸サービス、牛馬の育成、酪農、養鶏、養豚、内水�
 rateDefinitions:
   - start: 2023-04
     end: 2025-04
-    employee:
-      unemploymentBenefitsRate: "0.007"
-    employer:
-      unemploymentBenefitsRate: "0.007"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.007"
+      employerRate: "0.007"
+    employmentPrograms:
+      employerRate: "0.0035"
 
   - start: 2025-04
     end: 2026-04
-    employee:
-      unemploymentBenefitsRate: "0.0065"
-    employer:
-      unemploymentBenefitsRate: "0.0065"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.0065"
+      employerRate: "0.0065"
+    employmentPrograms:
+      employerRate: "0.0035"
 
   - start: 2026-04
-    employee:
-      unemploymentBenefitsRate: "0.006"
-    employer:
-      unemploymentBenefitsRate: "0.006"
-      twoBusinessesRate: "0.0035"
+    unemploymentBenefits:
+      employeeRate: "0.006"
+      employerRate: "0.006"
+    employmentPrograms:
+      employerRate: "0.0035"

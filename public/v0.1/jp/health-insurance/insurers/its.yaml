@@ -2,53 +2,66 @@ name: ITS
 rateDefinitions:
   - start: 2024-03
     end: 2025-04
-    employee:
-      basicHealthRate: "0.026334"
-      specificHealthRate: "0.020516"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.01"
-    employer:
-      basicHealthRate: "0.026334"
-      specificHealthRate: "0.020516"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.01"
+    healthInsurance:
+      basic:
+        employeeRate: "0.026334"
+        employerRate: "0.026334"
+      specific:
+        employeeRate: "0.020516"
+        employerRate: "0.020516"
+      adjustment:
+        employeeRate: "0.00065"
+        employerRate: "0.00065"
+    careInsurance:
+      employeeRate: "0.01"
+      employerRate: "0.01"
 
   - start: 2025-04
     end: 2026-03
-    employee:
-      basicHealthRate: "0.0275"
-      specificHealthRate: "0.01935"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
-    employer:
-      basicHealthRate: "0.0275"
-      specificHealthRate: "0.01935"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
+    healthInsurance:
+      basic:
+        employeeRate: "0.0275"
+        employerRate: "0.0275"
+      specific:
+        employeeRate: "0.01935"
+        employerRate: "0.01935"
+      adjustment:
+        employeeRate: "0.00065"
+        employerRate: "0.00065"
+    careInsurance:
+      employeeRate: "0.009"
+      employerRate: "0.009"
 
   - start: 2026-03
     end: 2026-04
-    employee:
-      basicHealthRate: "0.028129"
-      specificHealthRate: "0.018721"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
-    employer:
-      basicHealthRate: "0.028129"
-      specificHealthRate: "0.018721"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
+    healthInsurance:
+      basic:
+        employeeRate: "0.028129"
+        employerRate: "0.028129"
+      specific:
+        employeeRate: "0.018721"
+        employerRate: "0.018721"
+      adjustment:
+        employeeRate: "0.00065"
+        employerRate: "0.00065"
+    careInsurance:
+      employeeRate: "0.009"
+      employerRate: "0.009"
 
   - start: 2026-04
-    employee:
-      basicHealthRate: "0.026979"
-      specificHealthRate: "0.018721"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
-      childcareSupportRate: "0.00115"
-    employer:
-      basicHealthRate: "0.026979"
-      specificHealthRate: "0.018721"
-      adjustmentHealthRate: "0.00065"
-      careRate: "0.009"
-      childcareSupportRate: "0.00115"
+    healthInsurance:
+      basic:
+        employeeRate: "0.026979"
+        employerRate: "0.026979"
+      specific:
+        employeeRate: "0.018721"
+        employerRate: "0.018721"
+      adjustment:
+        employeeRate: "0.00065"
+        employerRate: "0.00065"
+    careInsurance:
+      employeeRate: "0.009"
+      employerRate: "0.009"
+    childcareSupport:
+      employeeRate: "0.00115"
+      employerRate: "0.00115"
