@@ -1,5 +1,6 @@
 - grade: 1
   amount: 88000
+  lowerLimit: 0
   upperLimit: 93000
 
 - grade: 2
