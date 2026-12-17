@@ -18,12 +18,12 @@
 
 分類 | 内容 | パス例
 --- | --- | ---
-年金 | 標準報酬月額表 | `public/v0.1/jp/pension/standard-monthly-remuneration-tables/2020-09.yaml`
+年金 | 標準報酬月額表 | `public/v0.1/jp/pension/standard-monthly-remuneration-tables/2027-09.yaml`
 年金 | 区分（料率） | `public/v0.1/jp/pension/insured-person-types/general.yaml`
 健康保険 | 標準報酬月額表 | `public/v0.1/jp/health-insurance/standard-monthly-remuneration-tables/2016-04.yaml`
 健康保険 | 保険者（例：協会けんぽ東京、ITS） | `public/v0.1/jp/health-insurance/insurers/kyoukaikenpo-tokyo.yaml`
 雇用保険 | 区分（料率） | `public/v0.1/jp/employment-insurance/business-types/general.yaml`
-源泉徴収 | 月額表 | `public/v0.1/jp/withholding-tax/monthly-tables/2026-01-01.yaml`
+源泉徴収 | 月額表 | `public/v0.1/jp/withholding-tax/monthly-tables/2027-01-01.yaml`
 
 ## API
 
@@ -35,8 +35,8 @@
 # 最初に標準報酬月額表の一覧を取得
 curl https://opendata.renjaku.co.jp/v0.1/jp/pension/standard-monthly-remuneration-tables.json
 
-# 現在日時をもとに目当ての月額表を特定
-TARGET=2020-09
+# 例として 2027 年 9 月分に適用される表の ID を指定
+TARGET=2027-09
 
 # 目当ての月額表を取得
 curl https://opendata.renjaku.co.jp/v0.1/jp/pension/standard-monthly-remuneration-tables/$TARGET.json
@@ -52,11 +52,14 @@ async function get(resource) {
   return await resp.json();
 }
 
-async function getPensionTable(date) {
+async function getPensionTable(yearMonth) {
   const tables = await get('/pension/standard-monthly-remuneration-tables.json');
-  const { id } = tables.find(({ start, end }) =>
-    new Date(start) <= date && (date < new Date(end) || !end)
+  const table = tables.find(({ start, end }) =>
+    start <= yearMonth && (end === undefined || yearMonth < end)
   );
-  return await get(`/pension/standard-monthly-remuneration-tables/${id}.json`);
+  if (!table) throw new RangeError(`対象年月に該当する表がありません: ${yearMonth}`);
+  return get(`/pension/standard-monthly-remuneration-tables/${table.id}.json`);
 }
+
+const pensionTable = await getPensionTable('2027-09');
 ```
